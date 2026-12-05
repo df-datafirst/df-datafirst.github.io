@@ -424,9 +424,12 @@ def links_block(doc, form):
 </div>
 <p class="small" style="margin:0">문의: <a href="{KAKAO}">카카오톡 오픈채팅</a> · 인스타그램 <a href="{INSTA}">@df_datafirst</a></p>"""
 
-apply = cover("2027 겨울 시즌 모집 안내",
-    "DF 동아리 신입 부원과 단기 프로그램 「입문자를 위한 머신러닝」 참가자를 함께 모집합니다. 두 과정은 동시에 활동할 수 없으니, 둘 다 관심이 있다면 아래 중복 지원 안내를 먼저 확인하시기 바랍니다.") + f"""
-<section class="band"><div class="wrap tracks">
+apply = cover("모집 안내",
+    "DF는 매 시즌 동아리 신입 부원과 단기 프로그램 「입문자를 위한 머신러닝」 참가자를 모집합니다. 지원 전에 이번 시즌 모집 안내와 함께 <a href=\"#evaluation\">평가 절차</a>도 꼭 확인하시기 바랍니다.") + f"""
+<section class="band"><div class="wrap">
+  <h2 class="sec-title">2027 겨울 시즌 모집 안내</h2>
+  <p class="eval-sub">두 과정은 동시에 활동할 수 없으니, 둘 다 관심이 있다면 아래 <a href="#dup">중복 지원 안내</a>를 먼저 확인하시기 바랍니다.</p>
+  <div class="tracks">
   <article class="track" id="club">
     <div class="head">
       <h2>DF 동아리 신입 부원</h2>
@@ -496,6 +499,7 @@ apply = cover("2027 겨울 시즌 모집 안내",
       <details class="poster"><summary>모집 포스터 보기</summary><img src="img/poster-ml.jpg" width="891" height="1260" alt="DF 2027 겨울 시즌 입문자를 위한 머신러닝 모집 포스터" loading="lazy"></details>
     </div>
   </article>
+</div>
 </div></section>
 
 <section class="band tint"><div class="wrap">
@@ -534,7 +538,7 @@ apply = cover("2027 겨울 시즌 모집 안내",
 </div></section>
 
 <section class="band"><div class="wrap prose">
-  <h2 class="sec-title">중복 지원 안내</h2>
+  <h2 class="sec-title" id="dup">중복 지원 안내</h2>
   <p>동아리와 단기 프로그램은 활동 집중도를 위해 동시에 활동할 수 없습니다.</p>
   <p><strong>두 과정 모두 관심이 있다면 동아리에 먼저 지원하시기 바랍니다.</strong> 동아리에 합격하지 못했다면, 결과를 확인한 뒤 단기 프로그램 모집 기간 안에 단기 프로그램에 지원할 수 있습니다.</p>
   <p>단기 프로그램 참여가 더 우선이라면, 아쉽지만 동아리에는 지원하지 않고 단기 프로그램에만 지원하시는 것을 권장드립니다. 어느 쪽으로 지원할지는 각자의 상황에 맞게 판단하시기 바랍니다.</p>
