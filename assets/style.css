@@ -390,3 +390,7 @@ a.stat span{color:var(--navy)}
 /* v16: DF wordmark */
 .brand{font-size:22px;letter-spacing:.01em}
 .brand small{margin-top:2px}
+
+/* v17: new hero original */
+.hero{background:linear-gradient(90deg,#d6e2f8,#5a8fe0)}
+.hero img{max-width:2400px;aspect-ratio:2/1}
