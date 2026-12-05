@@ -97,7 +97,7 @@
     const lb = document.createElement('div');
     lb.className = 'lb'; lb.setAttribute('role', 'dialog'); lb.setAttribute('aria-modal', 'true'); lb.setAttribute('aria-label', '크게 보기');
     lb.innerHTML = '<div class="lb-stage"><img alt=""></div>' +
-      '<button type="button" class="lb-close" aria-label="닫기">✕</button><p class="lb-hint">휴대폰을 가로로 돌리면 더 크게 볼 수 있어요</p>' +
+      '<button type="button" class="lb-close" aria-label="닫기">✕</button><p class="lb-hint">휴대폰을 가로로 돌리면 더 크게 볼 수 있습니다</p>' +
       (n > 1 ? '<button type="button" class="lb-prev" aria-label="이전 장">‹</button><button type="button" class="lb-next" aria-label="다음 장">›</button><div class="lb-count"></div>' : '');
     const pic = lb.querySelector('img'), count = lb.querySelector('.lb-count');
     const bp = lb.querySelector('.lb-prev'), bn = lb.querySelector('.lb-next');
