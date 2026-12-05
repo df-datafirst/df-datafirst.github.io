@@ -38,7 +38,7 @@ def page(fname, title, body, desc="데이터분석·AI 연합동아리 DF(Data F
 <meta name="description" content="{desc}">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/style.css?v=6">
+<link rel="stylesheet" href="assets/style.css?v=7">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B2XD9648JP"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-B2XD9648JP');</script>
 </head>
@@ -67,7 +67,7 @@ def page(fname, title, body, desc="데이터분석·AI 연합동아리 DF(Data F
     <p class="copy">© 2023–2027 Data First (DF). All rights reserved.</p>
   </div>
 </footer>
-<script src="assets/site.js?v=5"></script>
+<script src="assets/site.js?v=7"></script>
 </body>
 </html>
 """
@@ -97,8 +97,8 @@ home = f"""
       <p class="notice">2027 겨울 시즌 동아리·단기 프로그램 모집을 진행하고 있습니다. <a href="apply.html">모집 안내 보기</a></p>
     </div>
     <div class="stats">
-      <div class="stat"><b>150+</b><span>진행 프로젝트</span><em>2026.11 기준</em></div>
-      <div class="stat"><b>35+</b><span>공모전·경진대회 수상</span><em>2024년~</em></div>
+      <a class="stat" href="projects.html"><b>150+</b><span>진행 프로젝트 →</span><em>2026.11 기준</em></a>
+      <a class="stat" href="club.html#awards"><b>35+</b><span>공모전·경진대회 수상 →</span><em>2024년~</em></a>
       <div class="stat"><b>150+</b><span>역대 부원</span><em>누적</em></div>
     </div>
   </div>
@@ -110,8 +110,9 @@ home = f"""
     <p>DF는 2023년 3월 23일 설립되어 매 기수 30~40명의 대학생이 <strong>CV, NLP, Tabular</strong> 분야의 실전 프로젝트와 논문 작성을 수행하는 <strong>프로젝트 기반 데이터분석·AI 연합동아리</strong>입니다.</p>
     <p>매주 목요일 <strong>정기 세션</strong>과 다양한 활동을 진행하며, <strong>공모전 수상</strong>과 <strong>학술적 역량 강화</strong>를 목표로 이론 교육보다는 바로 투입 가능한 실무형 활동을 지향합니다.</p>
     <p>DF에서 운영하는 단기 프로그램 <a href="program.html">「입문자를 위한 머신러닝」</a>에서는 프로젝트에 꼭 필요한 머신러닝 핵심 역량을 집중적으로 배울 수 있습니다. 입문자도 탄탄한 기초를 다지고, 이후 DF 부원 지원에 필요한 역량을 미리 갖출 수 있습니다.</p>
+    <div class="btns" style="margin-top:22px"><a class="btn" href="club.html">동아리 활동 자세히 보기 →</a><a class="btn ghost" href="program.html">단기 프로그램 알아보기</a></div>
   </div>
-  <img class="photo" src="img/df-poster.jpg" width="800" height="801" alt="DF : Data First, 2023.03.23 ~ 포스터" loading="lazy">
+  <div class="logo-panel"><img src="img/logo-navy.svg" alt="Data First 로고" loading="lazy"><p><b>Data First</b><span>Since 2023.03.23</span></p></div>
 </div></section>
 """
 page("index.html", "데이터분석 AI 연합동아리 DF", home)
@@ -275,7 +276,7 @@ program = cover("입문자를 위한 머신러닝",
     <div class="card"><h3>대면 세션</h3><p style="margin:0">학습한 내용을 발표·공유하고, 공모전 수상이나 연구 경험이 있는 DF 소속 리드 멘토가 핵심 정리와 질의응답, 피드백으로 진행 상황을 점검합니다.</p></div>
     <div class="card"><h3>팀 프로젝트</h3><p style="margin:0">팀을 이뤄 배운 내용을 바탕으로 실습 프로젝트를 수행합니다. 대면·비대면 진행 방식은 팀별로 협의해 정합니다.</p></div>
   </div>
-  <p class="small" style="margin-top:16px">활동 시간은 시즌마다 달라요. <a href="apply.html">모집 안내</a>에서 확인해 주세요.</p>
+  <p class="small" style="margin-top:16px">활동 시간은 시즌마다 달라요. <a href="apply.html#ml">모집 안내</a>에서 확인해 주세요.</p>
 </div></section>
 
 <section class="band"><div class="wrap grid2">
@@ -297,6 +298,14 @@ program = cover("입문자를 위한 머신러닝",
       <dt>사용처</dt><dd>장소 대관비, 조별 프로젝트 지원금, 멘토 활동비, 프로그램 운영비. 운영 후 남은 금액은 우수팀 시상 등 참가자 상품비로 사용합니다.</dd>
     </dl>
   </div>
+</div></section>
+
+<section class="band tint"><div class="wrap cta-row">
+  <div>
+    <h2 class="sec-title" style="margin-bottom:8px">함께 시작해 볼까요?</h2>
+    <p style="margin:0">이번 시즌 모집 일정과 지원 방법은 지원하기 페이지에서 확인할 수 있습니다.</p>
+  </div>
+  <a class="btn" href="apply.html#ml">단기 프로그램 지원하기 →</a>
 </div></section>
 """
 page("program.html", "데이터분석 AI 연합동아리 DF - 단기 프로그램", program)
@@ -493,6 +502,20 @@ apply = cover("2027 겨울 시즌 모집 안내",
 """
 page("apply.html", "데이터분석 AI 연합동아리 DF - 지원하기", apply)
 
+import datetime
+TODAY = datetime.date.today()
+SEASONS = [("겨울","12~2월"),("봄","3~5월"),("여름","6~8월"),("가을","9~11월")]
+def season_of(d):
+    m = d.month
+    return (d.year + 1, 0) if m == 12 else (d.year, {1:0,2:0,3:1,4:1,5:1,6:2,7:2,8:2,9:3,10:3,11:3}[m])
+def seasons_html(d):
+    y, cur = season_of(d)
+    chip = lambda yy, k, cls="": f'<div class="ss{cls}"><b>{yy} {SEASONS[k][0]}</b><span>{SEASONS[k][1]}</span></div>'
+    arr = '<i class="arr" aria-hidden="true"></i>'
+    row = arr.join(chip(y, k, " now" if k == cur else (" past" if k < cur else "")) for k in range(4))
+    return (chip(y-1, 3, " past") + arr + f'<div class="ss-year"><p class="ss-label">DF의 {y}년</p><div class="ss-row">{row}</div></div>'
+            + arr + chip(y+1, 0))
+
 # ---------------------------------------------------------------- schedule
 rows = [
     ("2026-12-29", "2027-01-02", "0주차", ("12/29(화)", "활동 없음", True), ("12/31(목)", "OT", "")),
@@ -516,25 +539,8 @@ schedule = cover("2027 겨울 시즌 일정",
     "동아리 정기 세션은 매주 목요일 17:00, 단기 프로그램 대면 세션은 매주 화요일 17:00에 진행됩니다. 이번 주는 노란색으로 표시됩니다.") + f"""
 <section class="band"><div class="wrap">
   <h2 class="sec-title">시즌 흐름</h2>
-  <div class="seasons" aria-label="DF 시즌 순서">
-    <div class="ss past"><b>2026 가을</b><span>지난 시즌</span></div>
-    <i class="arr" aria-hidden="true"></i>
-    <div class="ss-year">
-      <p class="ss-label">DF의 2027년</p>
-      <div class="ss-row">
-        <div class="ss now"><b>2027 겨울</b><span>2026.12.29 시작</span></div>
-        <i class="arr" aria-hidden="true"></i>
-        <div class="ss"><b>2027 봄</b></div>
-        <i class="arr" aria-hidden="true"></i>
-        <div class="ss"><b>2027 여름</b></div>
-        <i class="arr" aria-hidden="true"></i>
-        <div class="ss"><b>2027 가을</b></div>
-      </div>
-    </div>
-    <i class="arr" aria-hidden="true"></i>
-    <div class="ss"><b>2028 겨울</b></div>
-  </div>
-  <p class="ss-note">DF는 <strong>겨울 시즌부터 한 해가 시작</strong>됩니다. 그래서 2026년 12월 말에 시작하는 이번 겨울 시즌을 <strong>2027 겨울</strong>이라고 부르고, 이어서 2027 봄 · 여름 · 가을 시즌이 진행됩니다. 2027 겨울 시즌은 2026년 12월 29일 주(0주차, 12월 31일 OT)에 시작해 2027년 2월 말까지 이어집니다.</p>
+  <div class="seasons" id="seasons" aria-label="DF 시즌 순서">{seasons_html(TODAY)}</div>
+  <p class="ss-note">DF는 <strong>겨울 시즌부터 한 해를 시작</strong>합니다. 12월에 시작하는 겨울 시즌에는 다음 해 연도를 붙여, 예를 들어 2026년 12월에 시작하는 겨울 시즌을 <strong>2027 겨울</strong>이라고 부릅니다. 시즌은 보통 겨울(12~2월) · 봄(3~5월) · 여름(6~8월) · 가을(9~11월)로 나뉘며, 시즌별 정확한 시작일은 아래 주차별 일정에서 확인할 수 있습니다.</p>
 
   <h2 class="sec-title" style="margin-top:44px">2027 겨울 주차별 일정</h2>
   <table class="tbl">

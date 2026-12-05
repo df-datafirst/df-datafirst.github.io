@@ -324,3 +324,16 @@ html.lb-open{overflow:hidden}
   .arr{width:2px;height:14px;margin:0 auto}
   .arr::after{right:-4px;top:auto;bottom:-2px;border:5px solid transparent;border-top:7px solid var(--muted);border-bottom:0}
 }
+
+/* v7 */
+a.stat{text-decoration:none;color:inherit;transition:background .15s}
+a.stat:hover{background:var(--tint)}
+a.stat span{color:var(--navy)}
+.logo-panel{background:#fff;border:1px solid var(--line);border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:44px 24px;max-width:380px;width:100%;justify-self:center}
+.logo-panel img{width:150px;height:auto}
+.logo-panel p{margin:0;text-align:center}
+.logo-panel b{display:block;font-size:26px;font-weight:800;color:var(--navy);letter-spacing:-.01em}
+.logo-panel span{display:block;margin-top:4px;font-size:14px;color:var(--muted)}
+.cta-row{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.ss.now span::after{content:" · 지금";font-weight:700}
+@media (max-width:720px){.logo-panel{padding:32px 20px}.logo-panel img{width:110px}}
