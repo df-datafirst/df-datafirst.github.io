@@ -337,3 +337,6 @@ a.stat span{color:var(--navy)}
 .cta-row{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .ss.now span{font-weight:700}
 @media (max-width:720px){.logo-panel{padding:32px 20px}.logo-panel img{width:110px}}
+.hero-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.hero-btns .btn{padding:10px 14px;font-size:14.5px;white-space:nowrap}
+@media (max-width:640px){.hero-btns{flex-direction:column}.hero-btns .btn{font-size:15px}}

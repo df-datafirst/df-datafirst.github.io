@@ -38,7 +38,7 @@ def page(fname, title, body, desc="데이터분석·AI 연합동아리 DF(Data F
 <meta name="description" content="{desc}">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/style.css?v=8">
+<link rel="stylesheet" href="assets/style.css?v=9">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B2XD9648JP"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-B2XD9648JP');</script>
 </head>
@@ -94,8 +94,7 @@ home = f"""
     <div>
       <h1>데이터를 향한 열정,<br>프로젝트로 증명합니다</h1>
       <p>DF는 서울권 대학(원)생이 CV·NLP·Tabular 분야의 실전 프로젝트와 논문 작성을 함께하는 데이터분석·AI 연합동아리입니다.</p>
-      <div class="btns" style="margin:22px 0 14px"><a class="btn" href="club.html">동아리 활동 알아보기 →</a><a class="btn ghost" href="program.html">단기 프로그램 알아보기 →</a></div>
-      <p class="notice">2027 겨울 시즌 동아리·단기 프로그램 모집을 진행하고 있습니다. <a href="apply.html">모집 안내 보기</a></p>
+      <div class="btns hero-btns"><a class="btn ghost" href="club.html">동아리 활동 알아보기 →</a><a class="btn ghost" href="program.html">단기 프로그램 알아보기 →</a><a class="btn" href="apply.html">2027 겨울 모집 안내 →</a></div>
     </div>
     <div class="stats">
       <a class="stat" href="projects.html"><b>150+</b><span>진행 프로젝트 →</span><em>2026.11 기준</em></a>
