@@ -51,4 +51,20 @@
     show(location.hash.slice(1), false);
     window.addEventListener('hashchange', () => show(location.hash.slice(1), false));
   }
+
+  // slide decks: swipe, buttons, arrow keys
+  for (const deck of document.querySelectorAll('.deck')) {
+    const track = deck.querySelector('.deck-track');
+    const n = +deck.dataset.n;
+    const cnt = deck.querySelector('.deck-count b');
+    const prev = deck.querySelector('.prev'), next = deck.querySelector('.next');
+    const idx = () => Math.round(track.scrollLeft / track.clientWidth);
+    const go = (i) => { i = Math.max(0, Math.min(n - 1, i)); track.scrollTo({left: i * track.clientWidth, behavior: 'smooth'}); };
+    const upd = () => { const i = idx(); cnt.textContent = i + 1; prev.disabled = i === 0; next.disabled = i === n - 1; };
+    prev.addEventListener('click', () => go(idx() - 1));
+    next.addEventListener('click', () => go(idx() + 1));
+    track.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') { e.preventDefault(); go(idx() + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(idx() - 1); } });
+    let t; track.addEventListener('scroll', () => { clearTimeout(t); t = setTimeout(upd, 60); }, {passive: true});
+    upd();
+  }
 }

@@ -257,3 +257,23 @@ p{margin:0 0 .9em}
 .tbl b.d{display:inline-block;min-width:5.6em;color:var(--navy);font-weight:700;white-space:nowrap}
 .tbl td.off{color:var(--muted)}
 @media (max-width:640px){.tbl td{grid-template-columns:6.4em minmax(0,1fr)}.tbl b.d{min-width:0;margin-right:4px}}
+
+/* v3 */
+.talk .when{margin-left:auto}
+a.pill{text-decoration:none}
+a.pill:hover{background:#ffe27a}
+a.jump{color:var(--navy);font-weight:700;text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--sky) 60%,transparent);text-underline-offset:3px}
+.sheet dt a.jump{text-decoration:none}
+.sheet dt a.jump::after{content:" ›"}
+.deck{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--tint)}
+.deck-track{list-style:none;margin:0;padding:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.deck-track::-webkit-scrollbar{display:none}
+.deck-track li{flex:0 0 100%;min-width:0;scroll-snap-align:center;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;background:#fff}
+.deck-track img{width:100%;height:100%;object-fit:contain}
+.deck-ctl{display:flex;align-items:center;justify-content:center;gap:14px;padding:6px 8px;border-top:1px solid var(--line);background:var(--card)}
+.deck-ctl button{width:44px;height:36px;border:1px solid var(--line);border-radius:9px;background:var(--card);color:var(--navy);font-size:22px;line-height:1;cursor:pointer}
+.deck-ctl button:hover{background:var(--tint)}
+.deck-ctl button:disabled{opacity:.35;cursor:default}
+.deck-count{font-size:14px;color:var(--muted);min-width:4.5em;text-align:center;font-variant-numeric:tabular-nums}
+.deck-count b{color:var(--navy)}
+.proj .season-label{display:block}
