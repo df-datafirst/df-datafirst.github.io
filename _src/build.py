@@ -94,6 +94,7 @@ home = f"""
     <div>
       <h1>데이터를 향한 열정,<br>프로젝트로 증명합니다</h1>
       <p>DF는 서울권 대학(원)생이 CV·NLP·Tabular 분야의 실전 프로젝트와 논문 작성을 함께하는 데이터분석·AI 연합동아리입니다.</p>
+      <div class="btns" style="margin:22px 0 14px"><a class="btn" href="club.html">동아리 활동 알아보기 →</a><a class="btn ghost" href="program.html">단기 프로그램 알아보기 →</a></div>
       <p class="notice">2027 겨울 시즌 동아리·단기 프로그램 모집을 진행하고 있습니다. <a href="apply.html">모집 안내 보기</a></p>
     </div>
     <div class="stats">
@@ -110,7 +111,6 @@ home = f"""
     <p>DF는 2023년 3월 23일 설립되어 매 기수 30~40명의 대학생이 <strong>CV, NLP, Tabular</strong> 분야의 실전 프로젝트와 논문 작성을 수행하는 <strong>프로젝트 기반 데이터분석·AI 연합동아리</strong>입니다.</p>
     <p>매주 목요일 <strong>정기 세션</strong>과 다양한 활동을 진행하며, <strong>공모전 수상</strong>과 <strong>학술적 역량 강화</strong>를 목표로 이론 교육보다는 바로 투입 가능한 실무형 활동을 지향합니다.</p>
     <p>DF에서 운영하는 단기 프로그램 <a href="program.html">「입문자를 위한 머신러닝」</a>에서는 프로젝트에 꼭 필요한 머신러닝 핵심 역량을 집중적으로 배울 수 있습니다. 입문자도 탄탄한 기초를 다지고, 이후 DF 부원 지원에 필요한 역량을 미리 갖출 수 있습니다.</p>
-    <div class="btns" style="margin-top:22px"><a class="btn" href="club.html">동아리 활동 자세히 보기 →</a><a class="btn ghost" href="program.html">단기 프로그램 알아보기</a></div>
   </div>
   <div class="logo-panel"><img src="img/logo-navy.svg" alt="Data First 로고" loading="lazy"><p><b>Data First</b><span>Since 2023.03.23</span></p></div>
 </div></section>
