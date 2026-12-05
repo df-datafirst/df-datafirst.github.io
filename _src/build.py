@@ -38,7 +38,7 @@ def page(fname, title, body, desc="데이터분석·AI 연합동아리 DF(Data F
 <meta name="description" content="{desc}">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/style.css?v=5">
+<link rel="stylesheet" href="assets/style.css?v=6">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B2XD9648JP"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-B2XD9648JP');</script>
 </head>
@@ -140,6 +140,10 @@ club = cover("DF 동아리 활동 안내",
   <div class="prose">
     <h2 class="sec-title">정기 세션</h2>
     <p>모든 부원은 매주 목요일 정기 세션에 참여해 팀별로 실전·연습 프로젝트 또는 논문 작성 활동을 진행합니다.</p>
+    <dl class="sheet" style="margin:0 0 18px">
+      <dt>시간</dt><dd>매주 목요일 · 방학 중 17시 / 학기 중 19시 (약 2시간)</dd>
+      <dt>장소</dt><dd>서울 소재 대학교 강의실 또는 강남역 스터디룸 (대면)</dd>
+    </dl>
     <p><strong>실전 프로젝트</strong>는 실제 데이터분석·AI 공모전과 경진대회에 참가해 수상을 목표로 합니다. 수상 이력은 <a class="jump" href="#awards">수상·논문</a> 탭에서 볼 수 있습니다.</p>
     <p><strong>연습 프로젝트</strong>는 캐글·데이콘 등의 플랫폼에서 CV, NLP, Tabular 프로젝트를 진행하며 실력을 쌓습니다.</p>
     <p><strong>논문 작성</strong>은 연구 주제를 맞추기 위해 사전에 팀 구성이 끝난 경우에만 참여할 수 있습니다. 완성한 논문으로 대학생 논문 경진대회에 참여하거나, 게재 승인(Accept)을 목표로 학회에 투고합니다.</p>
@@ -185,7 +189,7 @@ club = cover("DF 동아리 활동 안내",
 </div></section>
 
 <section class="band"><div class="wrap">
-  <h2 class="sec-title">수상 · 논문 게재</h2>
+  <h2 class="sec-title">수상 · 논문 2025–2026</h2>
   <div class="grid2">
     <div class="card">
       <h3>2026</h3>
@@ -511,6 +515,28 @@ trs = "".join(
 schedule = cover("2027 겨울 시즌 일정",
     "동아리 정기 세션은 매주 목요일 17:00, 단기 프로그램 대면 세션은 매주 화요일 17:00에 진행됩니다. 이번 주는 노란색으로 표시됩니다.") + f"""
 <section class="band"><div class="wrap">
+  <h2 class="sec-title">시즌 흐름</h2>
+  <div class="seasons" aria-label="DF 시즌 순서">
+    <div class="ss past"><b>2026 가을</b><span>지난 시즌</span></div>
+    <i class="arr" aria-hidden="true"></i>
+    <div class="ss-year">
+      <p class="ss-label">DF의 2027년</p>
+      <div class="ss-row">
+        <div class="ss now"><b>2027 겨울</b><span>2026.12.29 시작</span></div>
+        <i class="arr" aria-hidden="true"></i>
+        <div class="ss"><b>2027 봄</b></div>
+        <i class="arr" aria-hidden="true"></i>
+        <div class="ss"><b>2027 여름</b></div>
+        <i class="arr" aria-hidden="true"></i>
+        <div class="ss"><b>2027 가을</b></div>
+      </div>
+    </div>
+    <i class="arr" aria-hidden="true"></i>
+    <div class="ss"><b>2028 겨울</b></div>
+  </div>
+  <p class="ss-note">DF는 <strong>겨울 시즌부터 한 해가 시작</strong>됩니다. 그래서 2026년 12월 말에 시작하는 이번 겨울 시즌을 <strong>2027 겨울</strong>이라고 부르고, 이어서 2027 봄 · 여름 · 가을 시즌이 진행됩니다. 2027 겨울 시즌은 2026년 12월 29일 주(0주차, 12월 31일 OT)에 시작해 2027년 2월 말까지 이어집니다.</p>
+
+  <h2 class="sec-title" style="margin-top:44px">2027 겨울 주차별 일정</h2>
   <table class="tbl">
     <thead><tr><th>주차</th><th>단기 프로그램<small>매주 화요일 17:00</small></th><th>동아리 정기 세션<small>매주 목요일 17:00</small></th></tr></thead>
     <tbody>{trs}</tbody>
