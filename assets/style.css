@@ -367,3 +367,8 @@ a.stat span{color:var(--navy)}
 @media (max-width:860px){.eval-flow{grid-template-columns:minmax(0,1fr);gap:16px}.eval-flow li:not(.last)::after{right:auto;left:28px;top:auto;bottom:-13px;transform:none;border:6px solid transparent;border-top:8px solid var(--muted);border-bottom:0}}
 
 .opt{display:inline-block;margin-left:8px;padding:2px 9px;border-radius:999px;background:var(--tint);color:var(--muted);font-size:12.5px;font-weight:700;vertical-align:middle}
+.eval-track{margin-top:26px}
+.eval-track .eval-h{margin:0 0 12px}
+.eval-track .eval-flow{margin-top:14px}
+.eval-flow.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:860px){.eval-flow.c3{grid-template-columns:minmax(0,1fr)}}

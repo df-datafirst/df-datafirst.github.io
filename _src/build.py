@@ -38,7 +38,7 @@ def page(fname, title, body, desc="데이터분석·AI 연합동아리 DF(Data F
 <meta name="description" content="{desc}">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/style.css?v=12">
+<link rel="stylesheet" href="assets/style.css?v=13">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B2XD9648JP"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-B2XD9648JP');</script>
 </head>
@@ -259,7 +259,7 @@ program = cover("입문자를 위한 머신러닝",
     "DF가 동아리와 별도로 운영하는 단기 학습 프로그램입니다. 한 시즌 동안 머신러닝의 핵심 개념부터 팀 프로젝트까지 경험합니다.") + f"""
 <section class="band"><div class="wrap grid2">
   <div class="prose">
-    <h2 class="sec-title">단기 프로그램을 운영하는 이유</h2>
+    <h2 class="sec-title">단기 프로그램이란</h2>
     <p>DF 동아리는 별도의 교육 기간 없이 바로 프로젝트에 투입되는 실전 중심 동아리입니다. 그래서 동아리와 별개로, 프로젝트에 필요한 핵심 역량인 <strong>머신러닝</strong>을 집중적으로 배울 수 있는 단기 프로그램을 운영합니다.</p>
     <p>데이터분석을 처음 시작하는 분들이 기초를 탄탄히 다지고, 나중에 DF 정규 부원으로 합류할 수 있도록 돕는 디딤돌 역할을 합니다.</p>
   </div>
@@ -501,20 +501,36 @@ apply = cover("2027 겨울 시즌 모집 안내",
 <section class="band tint"><div class="wrap">
   <h2 class="sec-title">평가 절차</h2>
   <p class="eval-lead">DF는 공정하고 투명한 선발 과정으로 최고의 동료를 찾습니다.</p>
-  <p class="eval-sub">모든 지원자가 동등한 기회 속에서 평가받도록 공정성을 최우선으로 둡니다. 서류와 면접에서 아래 세 가지 기준으로 다각도로 평가합니다.</p>
-  <div class="grid3 eval-criteria">
-    <div class="card"><span class="num">01</span><h3>기본 자격</h3><p>즉시 프로젝트에 투입할 수 있는지</p></div>
-    <div class="card"><span class="num">02</span><h3>개인 역량</h3><p>데이터·AI에 대한 이해도와 경험</p></div>
-    <div class="card"><span class="num">03</span><h3>팀 활동 역량</h3><p>함께 프로젝트를 해 나갈 협업 태도</p></div>
+  <p class="eval-sub">모든 지원자가 동등한 기회 속에서 평가받도록 공정성을 최우선으로 둡니다. 동아리와 단기 프로그램 모두 과정별 세 가지 기준으로 지원자를 평가하며, 평가 위원회가 독립적으로 심사한 뒤 수치화한 점수로 합격자를 선발합니다.</p>
+
+  <div class="eval-track">
+    <h3 class="eval-h">동아리 신입 부원</h3>
+    <div class="grid3 eval-criteria">
+      <div class="card"><span class="num">01</span><h3>기본 자격</h3><p>즉시 프로젝트에 투입할 수 있는지</p></div>
+      <div class="card"><span class="num">02</span><h3>개인 역량</h3><p>데이터·AI에 대한 이해도와 경험</p></div>
+      <div class="card"><span class="num">03</span><h3>팀 활동 역량</h3><p>함께 프로젝트를 해 나갈 협업 태도</p></div>
+    </div>
+    <ol class="eval-flow">
+      <li><b>서류 심사</b><span>지원서 검토</span></li>
+      <li><b>면접</b><span>Zoom 비대면</span></li>
+      <li><b>독립 심사</b><span>운영진과 장기 활동 우수 부원으로 구성된 4인 평가 위원회</span></li>
+      <li class="last"><b>최종 선발</b><span>모든 평가 항목을 수치화한 정량 점수로 결정</span></li>
+    </ol>
   </div>
-  <h3 class="eval-h">선발 과정</h3>
-  <ol class="eval-flow">
-    <li><b>서류 심사</b><span>지원서 검토</span></li>
-    <li><b>면접</b><span>Zoom 비대면</span></li>
-    <li><b>독립 심사</b><span>운영진과 장기 활동 우수 부원으로 구성된 4인 평가 위원회</span></li>
-    <li class="last"><b>최종 선발</b><span>모든 평가 항목을 수치화한 정량 점수로 결정</span></li>
-  </ol>
-  <p class="small" style="margin-top:12px">단기 프로그램은 면접 없이 서류 심사로 선발합니다.</p>
+
+  <div class="eval-track">
+    <h3 class="eval-h">단기 프로그램 「입문자를 위한 머신러닝」</h3>
+    <div class="grid3 eval-criteria">
+      <div class="card"><span class="num">01</span><h3>참여 가능 여부</h3><p>서울권에서 매주 대면 세션에 빠짐없이 참여할 수 있는지</p></div>
+      <div class="card"><span class="num">02</span><h3>기초 역량</h3><p>파이썬 기초 문법에 대한 이해와 사용 경험</p></div>
+      <div class="card"><span class="num">03</span><h3>학습 의지</h3><p>머신러닝·데이터분석을 꾸준히 배우려는 성실함과 동기</p></div>
+    </div>
+    <ol class="eval-flow c3">
+      <li><b>서류 심사</b><span>지원서 검토</span></li>
+      <li><b>독립 심사</b><span>2인 평가 위원회</span></li>
+      <li class="last"><b>최종 선발</b><span>모든 평가 항목을 수치화한 정량 점수로 결정</span></li>
+    </ol>
+  </div>
 </div></section>
 
 <section class="band"><div class="wrap prose">
@@ -525,6 +541,11 @@ apply = cover("2027 겨울 시즌 모집 안내",
   <p><a href="qna.html">자주 묻는 질문 보기 →</a></p>
 </div></section>
 """
+_ab = split_bands(apply)
+apply = apply[:apply.index('<section class="band')] + tabs([
+    ("recruit", "모집 안내", _ab[0] + _ab[2]),
+    ("evaluation", "평가 절차", _ab[1]),
+])
 page("apply.html", "데이터분석 AI 연합동아리 DF - 지원하기", apply)
 
 import datetime
@@ -600,7 +621,7 @@ faq = [
     ("모집 절차는 공정하게 진행되나요?",
      """<p class="quote">DF는 공정하고 투명한 선발 과정으로 최고의 동료를 찾습니다.</p>
 <p>모든 지원자가 동등한 기회 속에서 평가받도록 공정성을 최우선으로 둡니다. 평가는 ① 즉시 프로젝트 투입이 가능한지(기본 자격), ② 데이터·AI에 대한 이해도와 경험(개인 역량), ③ 협업 태도(팀 활동 역량) 세 가지 기준으로 서류와 면접에서 다각도로 진행합니다.</p>
-<p>객관성을 위해 운영진과 장기 활동 우수 부원으로 구성된 4인 평가 위원회가 독립적으로 심사하며, 모든 평가 항목을 수치화한 정량 데이터로 최종 합격자를 선발합니다.</p>"""),
+<p>객관성을 위해 운영진과 장기 활동 우수 부원으로 구성된 4인 평가 위원회가 독립적으로 심사하며, 모든 평가 항목을 수치화한 정량 데이터로 최종 합격자를 선발합니다. 단기 프로그램은 2인 평가 위원회가 서류를 같은 방식으로 심사합니다. 자세한 평가 기준은 <a href="apply.html#evaluation">지원하기 › 평가 절차</a>에서 확인할 수 있습니다.</p>"""),
     ("그 밖의 질문은 어디로 문의하나요?",
      f"""<p><a href="{KAKAO}">카카오톡 오픈채팅방</a>으로 편하게 문의하시기 바랍니다.</p>"""),
 ]
