@@ -28,7 +28,7 @@ a{color:var(--navy)}
 h1,h2,h3{line-height:1.25;letter-spacing:-.02em;margin:0;text-wrap:balance}
 p{margin:0 0 .9em}
 .wrap{max-width:1120px;margin:0 auto;padding-inline:max(20px,env(safe-area-inset-left,0px))}
-.band{padding-block:clamp(40px,6vw,80px)}
+.band{padding-block:clamp(28px,4vw,56px)}
 .band.tint{background:var(--tint)}
 .skip{position:absolute;left:-999px;top:8px;background:var(--navy-solid);color:#fff;padding:8px 12px;border-radius:8px;z-index:100}
 .skip:focus{left:12px}
@@ -340,3 +340,9 @@ a.stat span{color:var(--navy)}
 .hero-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
 .hero-btns .btn{padding:10px 14px;font-size:14.5px;white-space:nowrap}
 @media (max-width:640px){.hero-btns{flex-direction:column}.hero-btns .btn{font-size:15px}}
+
+/* v10: tighter vertical rhythm */
+.cover+.band,.cover+main>.band:first-child,[role=tabpanel]>.band:first-child{padding-top:clamp(22px,3vw,40px)}
+.band:not(.tint)+.band:not(.tint),.band.tint+.band.tint{padding-top:0}
+.band .wrap>.season:first-child{border-top:0;padding-top:0}
+.sec-title{margin-bottom:14px}
