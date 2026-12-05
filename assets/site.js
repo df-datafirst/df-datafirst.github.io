@@ -66,5 +66,51 @@
     track.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') { e.preventDefault(); go(idx() + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(idx() - 1); } });
     let t; track.addEventListener('scroll', () => { clearTimeout(t); t = setTimeout(upd, 60); }, {passive: true});
     upd();
+    const imgs = [...track.querySelectorAll('img')];
+    deck.querySelector('.zoom').addEventListener('click', () => lightbox(imgs, idx(), go));
+    imgs.forEach((im, i) => { im.style.cursor = 'zoom-in'; im.addEventListener('click', () => lightbox(imgs, i, go)); });
+  }
+  for (const shot of document.querySelectorAll('.shot')) {
+    const im = shot.querySelector('img'), b = shot.querySelector('.zoom');
+    if (!im || !b) continue;
+    im.style.cursor = 'zoom-in';
+    const open = () => lightbox([im], 0);
+    im.addEventListener('click', open); b.addEventListener('click', open);
+  }
+
+  // fullscreen viewer
+  function lightbox(imgs, start, sync) {
+    const n = imgs.length; let i = start;
+    const lb = document.createElement('div');
+    lb.className = 'lb'; lb.setAttribute('role', 'dialog'); lb.setAttribute('aria-modal', 'true'); lb.setAttribute('aria-label', '크게 보기');
+    lb.innerHTML = '<div class="lb-stage"><img alt=""></div>' +
+      '<button type="button" class="lb-close" aria-label="닫기">✕</button><p class="lb-hint">휴대폰을 가로로 돌리면 더 크게 볼 수 있어요</p>' +
+      (n > 1 ? '<button type="button" class="lb-prev" aria-label="이전 장">‹</button><button type="button" class="lb-next" aria-label="다음 장">›</button><div class="lb-count"></div>' : '');
+    const pic = lb.querySelector('img'), count = lb.querySelector('.lb-count');
+    const bp = lb.querySelector('.lb-prev'), bn = lb.querySelector('.lb-next');
+    const show = (k) => {
+      i = Math.max(0, Math.min(n - 1, k));
+      pic.src = imgs[i].currentSrc || imgs[i].src; pic.alt = imgs[i].alt;
+      if (count) count.textContent = (i + 1) + ' / ' + n;
+      if (bp) { bp.disabled = i === 0; bn.disabled = i === n - 1; }
+    };
+    const close = () => {
+      document.removeEventListener('keydown', key); lb.remove(); document.documentElement.classList.remove('lb-open');
+      if (sync) sync(i);
+    };
+    const key = (e) => {
+      if (e.key === 'Escape') close();
+      else if (e.key === 'ArrowRight') show(i + 1);
+      else if (e.key === 'ArrowLeft') show(i - 1);
+    };
+    lb.querySelector('.lb-close').addEventListener('click', close);
+    if (bp) { bp.addEventListener('click', () => show(i - 1)); bn.addEventListener('click', () => show(i + 1)); }
+    lb.addEventListener('click', (e) => { if (e.target === lb || e.target.classList.contains('lb-stage')) close(); });
+    let x0 = null;
+    lb.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; }, {passive: true});
+    lb.addEventListener('touchend', (e) => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) show(i + (dx < 0 ? 1 : -1)); x0 = null; });
+    document.addEventListener('keydown', key);
+    document.body.appendChild(lb); document.documentElement.classList.add('lb-open');
+    show(i); lb.querySelector('.lb-close').focus();
   }
 }
