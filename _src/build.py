@@ -145,7 +145,7 @@ club = cover("DF 동아리 활동 안내",
     </dl>
     <p><strong>실전 프로젝트</strong>는 실제 데이터분석·AI 공모전과 경진대회에 참가해 수상을 목표로 합니다. 수상 이력은 <a class="jump" href="#awards">수상·논문</a> 탭에서 볼 수 있습니다.</p>
     <p><strong>연습 프로젝트</strong>는 캐글·데이콘 등의 플랫폼에서 CV, NLP, Tabular 프로젝트를 진행하며 실력을 쌓습니다.</p>
-    <p><strong>논문 작성</strong>은 연구 주제를 맞추기 위해 사전에 팀 구성이 끝난 경우에만 참여할 수 있습니다. 완성한 논문으로 대학생 논문 경진대회에 참여하거나, 게재 승인(Accept)을 목표로 학회에 투고합니다.</p>
+    <p><strong>논문 작성</strong>은 연구 주제를 맞추기 위해 사전에 팀 구성이 끝난 경우에만 참여할 수 있습니다. 완성한 논문으로 대학생 논문 경진대회에 참여하거나, 게재 승인을 목표로 학회에 투고합니다.</p>
   </div>
   <img class="photo" src="img/session.jpg" width="1100" height="824" alt="정기 세션에서 프로젝트를 발표하는 모습" loading="lazy">
 </div></section>
