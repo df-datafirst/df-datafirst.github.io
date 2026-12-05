@@ -38,7 +38,7 @@ def page(fname, title, body, desc="데이터분석·AI 연합동아리 DF(Data F
 <meta name="description" content="{desc}">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/style.css?v=15">
+<link rel="stylesheet" href="assets/style.css?v=16">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B2XD9648JP"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-B2XD9648JP');</script>
 </head>
@@ -46,7 +46,7 @@ def page(fname, title, body, desc="데이터분석·AI 연합동아리 DF(Data F
 <a class="skip" href="#main">본문 바로가기</a>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="index.html">{LOGO_INLINE}<span>Data First<small>데이터분석·AI 연합동아리</small></span></a>
+    <a class="brand" href="index.html">{LOGO_INLINE}<span>DF<small>데이터분석·AI 연합동아리</small></span></a>
     <button class="menu-btn" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <nav class="nav" id="nav" aria-label="주 메뉴">{links}<a href="apply.html"{cta_cur}>지원하기</a></nav>
   </div>
@@ -57,14 +57,14 @@ def page(fname, title, body, desc="데이터분석·AI 연합동아리 DF(Data F
 <footer class="foot">
   <div class="wrap">
     <div>
-      <a class="brand" href="index.html">{LOGO_WHITE}<span>Data First<small>데이터분석·AI 연합동아리 DF</small></span></a>
-      <p class="small" style="color:#a9b4da;margin-top:12px">서울권 대학생이 함께하는 프로젝트 기반 동아리</p>
+      <a class="brand" href="index.html">{LOGO_WHITE}<span>DF<small>데이터분석·AI 연합동아리 · Data First</small></span></a>
+      <p class="small" style="color:#a9b4da;margin-top:12px">서울권 대학생들이 모여 함께하는 프로젝트 기반 동아리</p>
     </div>
     <ul>
       <li>인스타그램 <a href="{INSTA}">@df_datafirst</a></li>
       <li>문의 <a href="{KAKAO}">카카오톡 오픈채팅</a></li>
     </ul>
-    <p class="copy">© 2023–2027 Data First (DF). All rights reserved.</p>
+    <p class="copy">© 2023–2027 DF. All rights reserved.</p>
   </div>
 </footer>
 <script src="assets/site.js?v=10"></script>
@@ -88,12 +88,12 @@ def split_bands(html):
 
 # ---------------------------------------------------------------- home
 home = f"""
-<section class="hero"><img src="img/hero.jpg" width="1568" height="776" alt="Data First 로고 아트워크"></section>
+<section class="hero"><img src="img/hero.jpg" width="1568" height="776" alt="DF 로고 아트워크"></section>
 <section class="band"><div class="wrap">
   <div class="intro">
     <div>
       <h1>데이터를 향한 열정,<br>프로젝트로 증명합니다</h1>
-      <p>DF는 서울권 대학생이 데이터분석·AI 실전 프로젝트와 논문 작성을 함께하는 연합동아리입니다.</p>
+      <p>DF는 서울권 대학생들이 모여 데이터분석·AI 실전 프로젝트와 논문 작성을 함께하는 연합동아리입니다.</p>
       <div class="btns hero-btns"><a class="btn ghost" href="club.html">동아리 활동 알아보기 →</a><a class="btn ghost" href="program.html">단기 프로그램 알아보기 →</a><a class="btn" href="apply.html">2027 겨울 모집 안내 →</a></div>
     </div>
     <div class="stats">
@@ -107,18 +107,18 @@ home = f"""
 <section class="band tint"><div class="wrap grid2" style="align-items:center">
   <div class="prose">
     <h2 class="sec-title">About DF</h2>
-    <p>DF는 2023년 3월 23일 설립되어 매 기수 30~40명의 대학생이 <strong>실전·연습 프로젝트</strong>와 <strong>논문 작성</strong>을 수행하는 <strong>프로젝트 기반 데이터분석·AI 연합동아리</strong>입니다.</p>
+    <p>DF는 2023년 3월 23일 설립되어 매 기수 30~40명의 대학생들이 모여 <strong>실전·연습 프로젝트</strong>와 <strong>논문 작성</strong>을 함께하는 <strong>프로젝트 기반 데이터분석·AI 연합동아리</strong>입니다.</p>
     <p>매주 목요일 <strong>정기 세션</strong>과 다양한 활동을 진행하며, <strong>공모전 수상</strong>과 <strong>학술적 역량 강화</strong>를 목표로 이론 교육보다는 바로 투입 가능한 실무형 활동을 지향합니다.</p>
     <p>DF에서 운영하는 단기 프로그램 <a href="program.html">「입문자를 위한 머신러닝」</a>에서는 프로젝트에 꼭 필요한 머신러닝 핵심 역량을 집중적으로 배울 수 있습니다. 입문자도 탄탄한 기초를 다지고, 이후 DF 부원 지원에 필요한 역량을 미리 갖출 수 있습니다.</p>
   </div>
-  <div class="logo-panel"><img src="img/logo-navy.svg" alt="Data First 로고" loading="lazy"><p><b>Data First</b><span>Since 2023.03.23</span></p></div>
+  <div class="logo-panel"><img src="img/logo-navy.svg" alt="DF 로고" loading="lazy"><p><b>DF</b><span>Since 2023.03.23</span></p></div>
 </div></section>
 """
 page("index.html", "데이터분석 AI 연합동아리 DF", home)
 
 # ---------------------------------------------------------------- club
 club = cover("DF 동아리 활동 안내",
-    "매 시즌 약 30명의 대학생이 팀을 이뤄 실전·연습 프로젝트와 논문을 진행하고, 스터디와 친목 활동으로 함께 성장합니다.") + f"""
+    "매 시즌 약 30명의 부원들이 팀을 이뤄 실전·연습 프로젝트와 논문을 진행하고, 스터디와 친목 활동으로 함께 성장합니다.") + f"""
 <section class="band"><div class="wrap grid2">
   <div class="prose">
     <h2 class="sec-title">활동 한눈에 보기</h2>
