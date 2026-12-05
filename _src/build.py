@@ -166,7 +166,7 @@ club = cover("DF 동아리 활동 안내",
 </div>
   <h3 class="eval-h" style="margin-top:30px">그 외 친목 활동 <small class="opt">선택 참여</small></h3>
   <dl class="sheet">
-    <dt>뒤풀이</dt><dd>매 프로젝트가 끝날 때마다 진행합니다.</dd>
+    <dt>뒤풀이</dt><dd>OT 및 프로젝트가 끝날 때마다 진행합니다.</dd>
     <dt>MT</dt><dd>1년에 두 번 진행합니다.</dd>
   </dl>
   <p class="small" style="margin-top:10px">뒤풀이와 MT는 세부 활동과 별개로 선택 참여입니다. (신입 부원 첫 뒤풀이 제외)</p>
