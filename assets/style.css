@@ -277,3 +277,8 @@ a.jump{color:var(--navy);font-weight:700;text-decoration:underline;text-decorati
 .deck-count{font-size:14px;color:var(--muted);min-width:4.5em;text-align:center;font-variant-numeric:tabular-nums}
 .deck-count b{color:var(--navy)}
 .proj .season-label{display:block}
+
+/* v4: larger type on PC */
+@media (min-width:1180px){html{zoom:1.1}}
+@media (min-width:1500px){html{zoom:1.2}}
+@media (min-width:1180px){body{font-size:17px}.small{font-size:15px}.sheet dt,.sheet dd{font-size:17px}.stat span{font-size:16px}}
