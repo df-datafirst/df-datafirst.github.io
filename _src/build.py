@@ -122,15 +122,14 @@ club = cover("DF 동아리 활동 안내",
 <section class="band"><div class="wrap grid2">
   <div class="prose">
     <h2 class="sec-title">활동 한눈에 보기</h2>
-    <p>필수로 참여하는 <a class="jump" href="#session">정기 세션</a>에서는 CV, NLP, Tabular 각 분야에 대한 관심과 희망하는 활동 형태를 고려해 팀을 구성합니다. 각 팀은 목표에 따라 <strong>실전·연습 프로젝트</strong>를 수행하거나 <strong>논문 작성</strong>을 진행하며, 공모전·경진대회 수상과 학술적 역량 강화를 함께 목표로 합니다.</p>
+    <p>필수로 참여하는 <a class="jump" href="#session">정기 세션</a>에서는 희망하는 활동 형태와 관심사를 고려해 팀을 구성합니다. 각 팀은 목표에 따라 <strong>실전·연습 프로젝트</strong>를 수행하거나 <strong>논문 작성</strong>을 진행하며, 공모전·경진대회 수상과 학술적 역량 강화를 함께 목표로 합니다.</p>
     <p>모든 부원은 정기 세션 외에도 매 시즌 최소 한 가지 <a class="jump" href="#study">세부 활동(스터디 또는 친목 테마)</a>에 참여합니다.</p>
     <p>DF는 매 시즌 부원을 모집합니다. 자세한 내용은 <a href="apply.html">지원하기</a>에서 확인할 수 있습니다.</p>
   </div>
   <dl class="sheet">
-    <dt><a class="jump" href="#session">정기 세션</a></dt><dd>매주 목요일 · 방학 17:00 / 학기 19:00 (약 2시간)</dd>
+    <dt><a class="jump" href="#session">정기 세션</a></dt><dd>실전 프로젝트 · 연습 프로젝트 · 논문 작성</dd>
+    <dt>시간</dt><dd>매주 목요일 · 방학 17:00 / 학기 19:00 (약 2시간)</dd>
     <dt>장소</dt><dd>서울 소재 대학교 강의실 또는 강남역 스터디룸 (대면)</dd>
-    <dt>분야</dt><dd>CV · NLP · Tabular</dd>
-    <dt>활동</dt><dd>실전 프로젝트 · 연습 프로젝트 · 논문 작성</dd>
     <dt><a class="jump" href="#study">세부 활동</a></dt><dd>스터디 또는 친목 테마 중 1개 이상</dd>
     <dt><a class="jump" href="#rules">회비</a></dt><dd>시즌당 약 2~3만 원</dd>
   </dl>
