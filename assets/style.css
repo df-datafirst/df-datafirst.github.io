@@ -335,5 +335,5 @@ a.stat span{color:var(--navy)}
 .logo-panel b{display:block;font-size:26px;font-weight:800;color:var(--navy);letter-spacing:-.01em}
 .logo-panel span{display:block;margin-top:4px;font-size:14px;color:var(--muted)}
 .cta-row{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
-.ss.now span::after{content:" · 지금";font-weight:700}
+.ss.now span{font-weight:700}
 @media (max-width:720px){.logo-panel{padding:32px 20px}.logo-panel img{width:110px}}

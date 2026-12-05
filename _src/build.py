@@ -38,7 +38,7 @@ def page(fname, title, body, desc="데이터분석·AI 연합동아리 DF(Data F
 <meta name="description" content="{desc}">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/style.css?v=7">
+<link rel="stylesheet" href="assets/style.css?v=8">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B2XD9648JP"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-B2XD9648JP');</script>
 </head>
@@ -67,7 +67,7 @@ def page(fname, title, body, desc="데이터분석·AI 연합동아리 DF(Data F
     <p class="copy">© 2023–2027 Data First (DF). All rights reserved.</p>
   </div>
 </footer>
-<script src="assets/site.js?v=7"></script>
+<script src="assets/site.js?v=8"></script>
 </body>
 </html>
 """
@@ -510,7 +510,7 @@ def season_of(d):
     return (d.year + 1, 0) if m == 12 else (d.year, {1:0,2:0,3:1,4:1,5:1,6:2,7:2,8:2,9:3,10:3,11:3}[m])
 def seasons_html(d):
     y, cur = season_of(d)
-    chip = lambda yy, k, cls="": f'<div class="ss{cls}"><b>{yy} {SEASONS[k][0]}</b><span>{SEASONS[k][1]}</span></div>'
+    chip = lambda yy, k, cls="": f'<div class="ss{cls}"><b>{yy} {SEASONS[k][0]}</b>{"<span>지금</span>" if "now" in cls else ""}</div>'
     arr = '<i class="arr" aria-hidden="true"></i>'
     row = arr.join(chip(y, k, " now" if k == cur else (" past" if k < cur else "")) for k in range(4))
     return (chip(y-1, 3, " past") + arr + f'<div class="ss-year"><p class="ss-label">DF의 {y}년</p><div class="ss-row">{row}</div></div>'
@@ -540,7 +540,7 @@ schedule = cover("2027 겨울 시즌 일정",
 <section class="band"><div class="wrap">
   <h2 class="sec-title">시즌 흐름</h2>
   <div class="seasons" id="seasons" aria-label="DF 시즌 순서">{seasons_html(TODAY)}</div>
-  <p class="ss-note">DF는 <strong>겨울 시즌부터 한 해를 시작</strong>합니다. 12월에 시작하는 겨울 시즌에는 다음 해 연도를 붙여, 예를 들어 2026년 12월에 시작하는 겨울 시즌을 <strong>2027 겨울</strong>이라고 부릅니다. 시즌은 보통 겨울(12~2월) · 봄(3~5월) · 여름(6~8월) · 가을(9~11월)로 나뉘며, 시즌별 정확한 시작일은 아래 주차별 일정에서 확인할 수 있습니다.</p>
+  <p class="ss-note">DF는 <strong>겨울 시즌부터 한 해를 시작</strong>합니다. 12월에 시작하는 겨울 시즌에는 다음 해 연도를 붙여, 예를 들어 2026년 12월에 시작하는 겨울 시즌을 <strong>2027 겨울</strong>이라고 부릅니다. 시즌은 학생 일정에 맞춰 겨울(겨울방학) · 봄(1학기) · 여름(여름방학) · 가을(2학기)로 나뉘며, 시즌별 정확한 시작일은 아래 주차별 일정에서 확인할 수 있습니다.</p>
 
   <h2 class="sec-title" style="margin-top:44px">2027 겨울 주차별 일정</h2>
   <table class="tbl">
