@@ -367,7 +367,7 @@ for s, title, award, img, tall, paras in projects_data:
     <div class="meta"><span class="tag">{s} 시즌</span><span class="award">{award}</span></div>
     <h3>{title}</h3>
     <p>{paras[0]}</p>
-    <details><summary>자세히 보기</summary><p>{paras[1]}</p></details>
+    <details><summary>내용 더보기</summary><p>{paras[1]}</p></details>
   </div>
 </article>"""))
 season_nav = ""
