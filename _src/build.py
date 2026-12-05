@@ -38,7 +38,7 @@ def page(fname, title, body, desc="데이터분석·AI 연합동아리 DF(Data F
 <meta name="description" content="{desc}">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/style.css?v=10">
+<link rel="stylesheet" href="assets/style.css?v=11">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B2XD9648JP"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-B2XD9648JP');</script>
 </head>
@@ -493,7 +493,26 @@ apply = cover("2027 겨울 시즌 모집 안내",
   </article>
 </div></section>
 
-<section class="band tint"><div class="wrap prose">
+<section class="band tint"><div class="wrap">
+  <h2 class="sec-title">평가 절차</h2>
+  <p class="eval-lead">DF는 공정하고 투명한 선발 과정으로 최고의 동료를 찾습니다.</p>
+  <p class="eval-sub">모든 지원자가 동등한 기회 속에서 평가받도록 공정성을 최우선으로 둡니다. 서류와 면접에서 아래 세 가지 기준으로 다각도로 평가합니다.</p>
+  <div class="grid3 eval-criteria">
+    <div class="card"><span class="num">01</span><h3>기본 자격</h3><p>즉시 프로젝트에 투입할 수 있는지</p></div>
+    <div class="card"><span class="num">02</span><h3>개인 역량</h3><p>데이터·AI에 대한 이해도와 경험</p></div>
+    <div class="card"><span class="num">03</span><h3>팀 활동 역량</h3><p>함께 프로젝트를 해 나갈 협업 태도</p></div>
+  </div>
+  <h3 class="eval-h">선발 과정</h3>
+  <ol class="eval-flow">
+    <li><b>서류 심사</b><span>지원서 검토</span></li>
+    <li><b>면접</b><span>Zoom 비대면</span></li>
+    <li><b>독립 심사</b><span>운영진과 장기 활동 우수 부원으로 구성된 4인 평가 위원회</span></li>
+    <li class="last"><b>최종 선발</b><span>모든 평가 항목을 수치화한 정량 점수로 결정</span></li>
+  </ol>
+  <p class="small" style="margin-top:12px">단기 프로그램은 면접 없이 서류 심사로 선발합니다.</p>
+</div></section>
+
+<section class="band"><div class="wrap prose">
   <h2 class="sec-title">중복 지원 안내</h2>
   <p>동아리와 단기 프로그램은 활동 집중도를 위해 동시에 활동할 수 없습니다.</p>
   <p><strong>두 과정 모두 관심이 있다면 동아리에 먼저 지원하시기 바랍니다.</strong> 동아리 최종 발표(12월 30일)가 단기 프로그램 서류 마감(1월 2일)보다 앞서 있어, 동아리에 합격하지 못했다면 결과를 확인한 뒤 단기 프로그램에 지원할 수 있습니다.</p>
