@@ -58,7 +58,7 @@ def page(fname, title, body, desc="데이터분석·AI 연합동아리 DF(Data F
   <div class="wrap">
     <div>
       <a class="brand" href="index.html">{LOGO_WHITE}<span>Data First<small>데이터분석·AI 연합동아리 DF</small></span></a>
-      <p class="small" style="color:#a9b4da;margin-top:12px">서울권 대학(원)생이 함께하는 프로젝트 기반 동아리</p>
+      <p class="small" style="color:#a9b4da;margin-top:12px">서울권 대학생이 함께하는 프로젝트 기반 동아리</p>
     </div>
     <ul>
       <li>인스타그램 <a href="{INSTA}">@df_datafirst</a></li>
@@ -93,7 +93,7 @@ home = f"""
   <div class="intro">
     <div>
       <h1>데이터를 향한 열정,<br>프로젝트로 증명합니다</h1>
-      <p>DF는 서울권 대학(원)생이 데이터분석·AI 실전 프로젝트와 논문 작성을 함께하는 연합동아리입니다.</p>
+      <p>DF는 서울권 대학생이 데이터분석·AI 실전 프로젝트와 논문 작성을 함께하는 연합동아리입니다.</p>
       <div class="btns hero-btns"><a class="btn ghost" href="club.html">동아리 활동 알아보기 →</a><a class="btn ghost" href="program.html">단기 프로그램 알아보기 →</a><a class="btn" href="apply.html">2027 겨울 모집 안내 →</a></div>
     </div>
     <div class="stats">
@@ -118,7 +118,7 @@ page("index.html", "데이터분석 AI 연합동아리 DF", home)
 
 # ---------------------------------------------------------------- club
 club = cover("DF 동아리 활동 안내",
-    "매 시즌 약 30명의 대학(원)생이 팀을 이뤄 실전·연습 프로젝트와 논문을 진행하고, 스터디와 친목 활동으로 함께 성장합니다.") + f"""
+    "매 시즌 약 30명의 대학생이 팀을 이뤄 실전·연습 프로젝트와 논문을 진행하고, 스터디와 친목 활동으로 함께 성장합니다.") + f"""
 <section class="band"><div class="wrap grid2">
   <div class="prose">
     <h2 class="sec-title">활동 한눈에 보기</h2>
