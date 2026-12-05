@@ -365,3 +365,5 @@ a.stat span{color:var(--navy)}
 .eval-flow b{display:block;font-size:16px;color:var(--ink,#111)}
 .eval-flow span{display:block;margin-top:4px;font-size:14px;color:var(--muted);line-height:1.5}
 @media (max-width:860px){.eval-flow{grid-template-columns:minmax(0,1fr);gap:16px}.eval-flow li:not(.last)::after{right:auto;left:28px;top:auto;bottom:-13px;transform:none;border:6px solid transparent;border-top:8px solid var(--muted);border-bottom:0}}
+
+.opt{display:inline-block;margin-left:8px;padding:2px 9px;border-radius:999px;background:var(--tint);color:var(--muted);font-size:12.5px;font-weight:700;vertical-align:middle}

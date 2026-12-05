@@ -38,7 +38,7 @@ def page(fname, title, body, desc="데이터분석·AI 연합동아리 DF(Data F
 <meta name="description" content="{desc}">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/style.css?v=11">
+<link rel="stylesheet" href="assets/style.css?v=12">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B2XD9648JP"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-B2XD9648JP');</script>
 </head>
@@ -152,7 +152,7 @@ club = cover("DF 동아리 활동 안내",
 </div></section>
 
 <section class="band"><div class="wrap">
-  <p style="margin:0 0 18px">모든 부원은 정기 세션 외에도 매 시즌 최소 한 가지 <strong>세부 활동(스터디 또는 친목 테마)</strong>에 참여합니다.</p>
+  <p style="margin:0 0 18px">모든 부원은 정기 세션 외에도 매 시즌 <strong>스터디 또는 친목 테마 중 최소 한 가지</strong>에 필수로 참여합니다.</p>
   <div class="grid2">
   <div class="card">
     <h3>스터디 활동</h3>
@@ -160,11 +160,16 @@ club = cover("DF 동아리 활동 안내",
     <p class="small" style="margin:0">2026 가을 시즌 기준: 논문 리뷰 스터디, 논문 작성 스터디</p>
   </div>
   <div class="card">
-    <h3>친목 활동</h3>
-    <p>프로젝트가 끝날 때마다 뒤풀이를 하고, 1년에 두 번 MT를 갑니다. 보드게임·영화·맛집 등 다양한 친목 테마도 운영합니다.</p>
-    <p class="small" style="margin:0">뒤풀이와 MT는 모두 선택 참여입니다. (신입 부원 첫 뒤풀이 제외)</p>
+    <h3>친목 테마</h3>
+    <p style="margin:0">보드게임·영화·맛집 등 다양한 친목 테마를 운영합니다. 관심 있는 테마를 골라 부원들과 함께 활동합니다.</p>
   </div>
 </div>
+  <h3 class="eval-h" style="margin-top:30px">그 외 친목 활동 <small class="opt">선택 참여</small></h3>
+  <dl class="sheet">
+    <dt>뒤풀이</dt><dd>매 프로젝트가 끝날 때마다 진행합니다.</dd>
+    <dt>MT</dt><dd>1년에 두 번 진행합니다.</dd>
+  </dl>
+  <p class="small" style="margin-top:10px">뒤풀이와 MT는 세부 활동과 별개로 선택 참여입니다. (신입 부원 첫 뒤풀이 제외)</p>
 </div></section>
 
 <section class="band tint"><div class="wrap">
