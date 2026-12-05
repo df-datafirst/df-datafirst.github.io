@@ -85,7 +85,7 @@
     const d = new Date(), m = d.getMonth() + 1;
     const y = m === 12 ? d.getFullYear() + 1 : d.getFullYear();
     const cur = m === 12 || m <= 2 ? 0 : m <= 5 ? 1 : m <= 8 ? 2 : 3;
-    const chip = (yy, k, c) => '<div class="ss' + (c ? ' ' + c : '') + '"><b>' + yy + ' ' + N[k][0] + '</b>' + (c === 'now' ? '<span>지금</span>' : '') + '</div>';
+    const chip = (yy, k, c) => '<div class="ss' + (c ? ' ' + c : '') + '"><b>' + yy + ' ' + N[k][0] + '</b></div>';
     const arr = '<i class="arr" aria-hidden="true"></i>';
     const row = [0, 1, 2, 3].map(k => chip(y, k, k === cur ? 'now' : k < cur ? 'past' : '')).join(arr);
     sf.innerHTML = chip(y - 1, 3, 'past') + arr + '<div class="ss-year"><p class="ss-label">DF의 ' + y + '년</p><div class="ss-row">' + row + '</div></div>' + arr + chip(y + 1, 0, '');

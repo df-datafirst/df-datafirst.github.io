@@ -38,7 +38,7 @@ def page(fname, title, body, desc="데이터분석·AI 연합동아리 DF(Data F
 <meta name="description" content="{desc}">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/style.css?v=13">
+<link rel="stylesheet" href="assets/style.css?v=14">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B2XD9648JP"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-B2XD9648JP');</script>
 </head>
@@ -67,7 +67,7 @@ def page(fname, title, body, desc="데이터분석·AI 연합동아리 DF(Data F
     <p class="copy">© 2023–2027 Data First (DF). All rights reserved.</p>
   </div>
 </footer>
-<script src="assets/site.js?v=9"></script>
+<script src="assets/site.js?v=10"></script>
 </body>
 </html>
 """
@@ -556,7 +556,7 @@ def season_of(d):
     return (d.year + 1, 0) if m == 12 else (d.year, {1:0,2:0,3:1,4:1,5:1,6:2,7:2,8:2,9:3,10:3,11:3}[m])
 def seasons_html(d):
     y, cur = season_of(d)
-    chip = lambda yy, k, cls="": f'<div class="ss{cls}"><b>{yy} {SEASONS[k][0]}</b>{"<span>지금</span>" if "now" in cls else ""}</div>'
+    chip = lambda yy, k, cls="": f'<div class="ss{cls}"><b>{yy} {SEASONS[k][0]}</b></div>'
     arr = '<i class="arr" aria-hidden="true"></i>'
     row = arr.join(chip(y, k, " now" if k == cur else (" past" if k < cur else "")) for k in range(4))
     return (chip(y-1, 3, " past") + arr + f'<div class="ss-year"><p class="ss-label">DF의 {y}년</p><div class="ss-row">{row}</div></div>'

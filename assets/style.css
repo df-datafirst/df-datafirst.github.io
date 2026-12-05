@@ -372,3 +372,9 @@ a.stat span{color:var(--navy)}
 .eval-track .eval-flow{margin-top:14px}
 .eval-flow.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media (max-width:860px){.eval-flow.c3{grid-template-columns:minmax(0,1fr)}}
+
+/* v14: season flow - current season bold only */
+.ss b{font-weight:500}
+.ss.past{opacity:1}
+.ss.now{background:var(--card);border-color:var(--line)}
+.ss.now b{font-weight:800;color:var(--navy)}
