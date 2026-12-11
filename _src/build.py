@@ -177,7 +177,7 @@ home = f"""
   <div class="prose">
     <h2 class="sec-title">About DF</h2>
     <p>DF는 2023년 3월 23일 설립되어 매 기수 30~40명의 대학생들이 모여 <strong>실전·연습 프로젝트</strong>와 <strong>논문 작성</strong>을 함께하는 <strong>프로젝트 기반 데이터분석·AI 연합동아리</strong>입니다.</p>
-    <p>매주 목요일 <strong>정기 세션</strong>과 다양한 활동을 진행하며, 긴 이론 교육보다 바로 프로젝트에 투입해 <strong>빠르게 결과물과 성과를 만드는 것</strong>을 지향합니다. 부원들은 한 시즌 안에 <strong>공모전 수상</strong>, <strong>논문</strong>, 포트폴리오 같은 결과물을 목표로 활동합니다.</p>
+    <p>매주 목요일 <strong>정기 세션</strong>과 다양한 활동을 진행하며, 긴 이론 교육보다 바로 프로젝트에 투입해 <strong>결과물과 성과를 만드는 것</strong>을 지향합니다. 부원들은 한 시즌 안에 <strong>공모전 수상</strong>, <strong>논문</strong>, 포트폴리오 같은 결과물을 목표로 활동합니다.</p>
     <p>DF에서 운영하는 단기 프로그램 <a href="program.html">「입문자를 위한 머신러닝」</a>에서는 프로젝트에 꼭 필요한 머신러닝 핵심 역량을 집중적으로 배울 수 있습니다. 입문자도 탄탄한 기초를 다지고, 이후 DF 부원 지원에 필요한 역량을 미리 갖출 수 있습니다.</p>
   </div>
   <div class="logo-panel"><img src="img/logo-navy.svg" alt="DF 로고" loading="lazy"><p><b>DF</b><span>Since 2023.03.23</span></p></div>
