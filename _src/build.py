@@ -237,7 +237,7 @@ club = cover("DF 동아리 활동 안내",
       <table class="awards">
         <tr><th>가을</th><td class="k">논문 게재</td><td>KSC 학술대회 <span class="who">이민서 외</span></td></tr>
         <tr><th></th><td class="k">논문 게재</td><td>KSC 학술대회 <span class="who">한유승 외</span></td></tr>
-        <tr><th></th><td class="k">논문 게재</td><td>KSC 학술대회 <span class="who">박준형</span></td></tr>
+        <tr><th></th><td class="k">논문 게재</td><td>KSC 학술대회 <span class="who">박준형 외</span></td></tr>
         <tr class="gap"><th>여름</th><td class="k">우수상</td><td>도서관 데이터 활용 공모전 <span class="who">강주영 외</span></td></tr>
         <tr class="gap"><th>봄</th><td class="k">우수상</td><td>한국경영컨설팅학회 경진대회 <span class="who">박예인 외</span></td></tr>
         <tr><th></th><td class="k">우수상</td><td>한국경영컨설팅학회 경진대회 <span class="who">장윤영 외</span></td></tr>
@@ -260,7 +260,7 @@ club = cover("DF 동아리 활동 안내",
         <tr class="gap"><th>여름</th><td class="k">우수상</td><td>도서관 데이터 활용 공모전 <span class="who">김준형 외</span></td></tr>
         <tr><th></th><td class="k">우수상</td><td>천안시 데이터 분석 아이디어 경진대회 <span class="who">서원석 외</span></td></tr>
         <tr><th></th><td class="k">장려상</td><td>소방안전 빅데이터 활용 경진대회 <span class="who">한유승 외</span></td></tr>
-        <tr class="gap"><th>봄</th><td class="k">포스터 논문</td><td>산재보험패널 학술대회 <span class="who">염동근 외</span></td></tr>
+        <tr class="gap"><th>봄</th><td class="k">포스터 논문</td><td>산재보험패널 학술대회 <span class="who">설정석 외</span><span class="paper">회귀 분석을 통한 산업재해 피해자의 우울증 예측: SHAP 분석을 통한 주요 영향 요인 탐색</span></td></tr>
         <tr><th></th><td class="k">장려상</td><td>한국산업경영시스템학회 경진대회 <span class="who">설정석 외</span></td></tr>
         <tr><th></th><td class="k">우수상</td><td>한국경영컨설팅학회 경진대회 <span class="who">김준형 외</span></td></tr>
         <tr><th></th><td class="k">장려상</td><td>한국경영컨설팅학회 경진대회 <span class="who">서원석 외</span></td></tr>
