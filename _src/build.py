@@ -17,15 +17,16 @@ SHEET = "https://docs.google.com/spreadsheets/d/1xHXDq-48LGXzBDFNHT0aXztTbpcf0U6
 
 NAV = [
     ("club.html", "동아리"),
-    ("program.html", "단기 프로그램"),
+    ("awards.html", "수상·논문"),
     ("projects.html", "주요 프로젝트"),
     ("seminar.html", "선배 특강"),
+    ("program.html", "단기 프로그램"),
     ("schedule.html", "일정"),
     ("qna.html", "Q&amp;A"),
 ]
 
 SUBNAV = {
-    "club.html": [("overview", "활동 개요"), ("awards", "수상·논문"), ("session", "정기 세션"),
+    "club.html": [("overview", "활동 개요"), ("session", "정기 세션"),
                   ("study", "세부 활동"), ("seminar-contest", "특강·공모전"), ("rules", "회비·회칙")],
     "apply.html": [("recruit", "모집 안내"), ("evaluation", "평가 절차")],
 }
@@ -224,7 +225,7 @@ club = cover("DF 동아리 활동 안내",
       <dt>시간</dt><dd>매주 목요일 · 방학 중 17시 / 학기 중 19시 (약 2시간)</dd>
       <dt>장소</dt><dd>서울 소재 대학교 강의실 또는 강남역 스터디룸 (대면)</dd>
     </dl>
-    <p><strong>실전 프로젝트</strong>는 실제 데이터분석·AI 공모전과 경진대회에 참가해 수상을 목표로 합니다. 수상 이력은 <a class="jump" href="#awards">수상·논문</a>에서 볼 수 있습니다.</p>
+    <p><strong>실전 프로젝트</strong>는 실제 데이터분석·AI 공모전과 경진대회에 참가해 수상을 목표로 합니다. 수상 이력은 <a class="jump" href="awards.html">수상·논문</a>에서 볼 수 있습니다.</p>
     <p><strong>연습 프로젝트</strong>는 캐글·데이콘 등의 플랫폼에서 CV, NLP, Tabular 프로젝트를 진행하며 실력을 쌓습니다.</p>
     <p><strong>논문 작성</strong>은 연구 주제를 맞추기 위해 사전에 팀 구성이 끝난 경우에만 참여할 수 있습니다. 완성한 논문으로 대학생 논문 경진대회에 참여하거나, 게재 승인을 목표로 학회에 투고합니다.</p>
   </div>
@@ -259,7 +260,7 @@ club = cover("DF 동아리 활동 안내",
     <div class="prose">
       <p><strong>선배 초청 특강</strong> — 취업한 현직자 선배와 대학원에 진학한 선배를 모셔 준비 과정과 노하우를 듣습니다. 정기 세션 시간에 월 1회 진행하며, 자유로운 Q&amp;A로 궁금한 점을 바로 물어볼 수 있습니다.</p>
       <p><strong>공모전 활동</strong> — 정기 세션의 실전 프로젝트 외에도, 참여하기 좋은 공모전이 있으면 팀을 나눠 단체로 도전합니다. 마음이 맞는 부원들끼리 따로 팀을 꾸려 참가하기도 합니다.</p>
-      <p>지금까지의 수상과 논문 게재 내역은 <a class="jump" href="#awards">수상·논문</a>에서 확인할 수 있습니다.</p>
+      <p>지금까지의 수상과 논문 게재 내역은 <a class="jump" href="awards.html">수상·논문</a>에서 확인할 수 있습니다.</p>
     </div>
     <div class="card">
       <h3>초청 선배</h3>
@@ -274,10 +275,6 @@ club = cover("DF 동아리 활동 안내",
   </div>
 </div></section>
 
-<section class="band"><div class="wrap">
-  <h2 class="sec-title">수상 · 논문 2025–2026</h2>
-{AWARDS_GRID}
-</div></section>
 
 <section class="band"><div class="wrap grid2">
   <div>
@@ -300,10 +297,9 @@ club = cover("DF 동아리 활동 안내",
 </div></section>
 """
 _cb = split_bands(club)
-_cb = [_cb[0], _cb[4], _cb[1], _cb[2], _cb[3], _cb[5]]
 club = club[:club.index('<section class="band')] + tabs(list(zip(
-    ["overview","awards","session","study","seminar-contest","rules"],
-    ["활동 개요","수상·논문","정기 세션","세부 활동","특강·공모전","회비·회칙"], _cb)))
+    ["overview","session","study","seminar-contest","rules"],
+    ["활동 개요","정기 세션","세부 활동","특강·공모전","회비·회칙"], _cb)))
 page("club.html", "데이터분석 AI 연합동아리 DF - 동아리", club)
 
 # ---------------------------------------------------------------- program
