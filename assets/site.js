@@ -29,7 +29,7 @@
   }
 
   // tabs: one panel at a time, plain #name in the URL
-  const bar = document.querySelector('.tabs');
+  const bar = document.querySelector('.tabs[role=tablist]');
   if (bar) {
     const btns = [...bar.querySelectorAll('button')];
     const show = (id, push) => {
@@ -89,6 +89,27 @@
     const arr = '<i class="arr" aria-hidden="true"></i>';
     const row = [0, 1, 2, 3].map(k => chip(y, k, k === cur ? 'now' : k < cur ? 'past' : '')).join(arr);
     sf.innerHTML = chip(y - 1, 3, 'past') + arr + '<div class="ss-year"><p class="ss-label">DF의 ' + y + '년</p><div class="ss-row">' + row + '</div></div>' + arr + chip(y + 1, 0, '');
+  }
+
+  // club page: highlight the section in view on the sticky jump bar
+  const jb = document.querySelector('.jumpbar');
+  if (jb) {
+    const links = [...jb.querySelectorAll('a')];
+    const secs = links.map(a => document.getElementById(a.getAttribute('href').slice(1))).filter(Boolean);
+    const mark = () => {
+      let cur = secs[0];
+      const line = jb.getBoundingClientRect().bottom + 140;
+      for (const s of secs) if (s.getBoundingClientRect().top <= line) cur = s;
+      const atEnd = innerHeight + scrollY >= document.documentElement.scrollHeight - 8;
+      if (atEnd && jb.dataset.clicked) cur = document.getElementById(jb.dataset.clicked) || cur;
+      links.forEach(a => {
+        const on = a.getAttribute('href') === '#' + cur.id;
+        if (on) { a.setAttribute('aria-current', 'true'); if (a.scrollIntoView && jb.dataset.last !== cur.id) { a.parentElement.scrollTo({ left: a.offsetLeft - 16, behavior: 'smooth' }); jb.dataset.last = cur.id; } }
+        else a.removeAttribute('aria-current');
+      });
+    };
+    links.forEach(a => a.addEventListener('click', () => { jb.dataset.clicked = a.getAttribute('href').slice(1); setTimeout(mark, 600); }));
+    addEventListener('scroll', mark, { passive: true }); mark();
   }
 
   // fullscreen viewer

@@ -48,7 +48,7 @@ def page(fname, title, body, desc="데이터분석·AI 연합동아리 DF(Data F
 <meta name="description" content="{desc}">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/style.css?v=19">
+<link rel="stylesheet" href="assets/style.css?v=21">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B2XD9648JP"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-B2XD9648JP');</script>
 </head>
@@ -77,7 +77,7 @@ def page(fname, title, body, desc="데이터분석·AI 연합동아리 DF(Data F
     <p class="copy">© 2023–2027 DF. All rights reserved.</p>
   </div>
 </footer>
-<script src="assets/site.js?v=11"></script>
+<script src="assets/site.js?v=15"></script>
 </body>
 </html>
 """
@@ -92,6 +92,15 @@ def tabs(items):
     btns = "".join(f'<button type="button" role="tab" id="t-{i}" aria-controls="{i}" aria-selected="{"true" if n==0 else "false"}">{l}</button>' for n,(i,l,_) in enumerate(items))
     panels = "".join(f'<div class="panel" id="{i}" role="tabpanel" aria-labelledby="t-{i}">{h}</div>' for i,_,h in items)
     return f'<div class="tabbar"><div class="wrap"><div class="tabs" role="tablist">{btns}</div></div></div>{panels}'
+
+def anchors(items):
+    """items: list of (id, label, band_html). All sections stay visible; a sticky bar jumps between them."""
+    links = "".join(f'<a href="#{i}">{l}</a>' for i, l, _ in items)
+    out = []
+    for n, (i, _, h) in enumerate(items):
+        h = re.sub(r'<section class="band[^"]*">', f'<section id="{i}" class="band{" tint" if n % 2 else ""} sec-anchor">', h, count=1)
+        out.append(h)
+    return f'<div class="tabbar jumpbar"><div class="wrap"><nav class="tabs" aria-label="동아리 페이지 목차">{links}</nav></div></div>' + "".join(out)
 
 def split_bands(html):
     return re.findall(r'<section class="band[^"]*">.*?</section>', html, flags=re.S)
@@ -170,7 +179,7 @@ club = cover("DF 동아리 활동 안내",
       <dt>시간</dt><dd>매주 목요일 · 방학 중 17시 / 학기 중 19시 (약 2시간)</dd>
       <dt>장소</dt><dd>서울 소재 대학교 강의실 또는 강남역 스터디룸 (대면)</dd>
     </dl>
-    <p><strong>실전 프로젝트</strong>는 실제 데이터분석·AI 공모전과 경진대회에 참가해 수상을 목표로 합니다. 수상 이력은 <a class="jump" href="#awards">수상·논문</a> 탭에서 볼 수 있습니다.</p>
+    <p><strong>실전 프로젝트</strong>는 실제 데이터분석·AI 공모전과 경진대회에 참가해 수상을 목표로 합니다. 수상 이력은 <a class="jump" href="#awards">수상·논문</a>에서 볼 수 있습니다.</p>
     <p><strong>연습 프로젝트</strong>는 캐글·데이콘 등의 플랫폼에서 CV, NLP, Tabular 프로젝트를 진행하며 실력을 쌓습니다.</p>
     <p><strong>논문 작성</strong>은 연구 주제를 맞추기 위해 사전에 팀 구성이 끝난 경우에만 참여할 수 있습니다. 완성한 논문으로 대학생 논문 경진대회에 참여하거나, 게재 승인을 목표로 학회에 투고합니다.</p>
   </div>
@@ -178,6 +187,7 @@ club = cover("DF 동아리 활동 안내",
 </div></section>
 
 <section class="band"><div class="wrap">
+  <h2 class="sec-title">세부 활동 (스터디·친목)</h2>
   <p style="margin:0 0 18px">모든 부원은 정기 세션 외에도 매 시즌 <strong>스터디 또는 친목 테마 중 최소 한 가지</strong>에 필수로 참여합니다.</p>
   <div class="grid2">
   <div class="card">
@@ -204,7 +214,7 @@ club = cover("DF 동아리 활동 안내",
     <div class="prose">
       <p><strong>선배 초청 특강</strong> — 취업한 현직자 선배와 대학원에 진학한 선배를 모셔 준비 과정과 노하우를 듣습니다. 정기 세션 시간에 월 1회 진행하며, 자유로운 Q&amp;A로 궁금한 점을 바로 물어볼 수 있습니다.</p>
       <p><strong>공모전 활동</strong> — 정기 세션의 실전 프로젝트 외에도, 참여하기 좋은 공모전이 있으면 팀을 나눠 단체로 도전합니다. 마음이 맞는 부원들끼리 따로 팀을 꾸려 참가하기도 합니다.</p>
-      <p>지금까지의 수상과 논문 게재 내역은 <a class="jump" href="#awards">수상·논문</a> 탭에서 확인할 수 있습니다.</p>
+      <p>지금까지의 수상과 논문 게재 내역은 <a class="jump" href="#awards">수상·논문</a>에서 확인할 수 있습니다.</p>
     </div>
     <div class="card">
       <h3>초청 선배</h3>
@@ -276,9 +286,9 @@ club = cover("DF 동아리 활동 안내",
 """
 _cb = split_bands(club)
 _cb = [_cb[0], _cb[4], _cb[1], _cb[2], _cb[3], _cb[5]]
-club = club[:club.index('<section class="band')] + tabs(list(zip(
+club = club[:club.index('<section class="band')] + anchors(list(zip(
     ["overview","awards","session","study","seminar-contest","rules"],
-    ["활동 개요","수상·논문","정기 세션","세부 활동(스터디·친목)","특강·공모전","회비·회칙"], _cb)))
+    ["활동 개요","수상·논문","정기 세션","세부 활동","특강·공모전","회비·회칙"], _cb)))
 page("club.html", "데이터분석 AI 연합동아리 DF - 동아리", club)
 
 # ---------------------------------------------------------------- program
