@@ -444,3 +444,6 @@ a.stat span{color:var(--navy)}
 
 /* v25: tab panels opened from a link land below the sticky tab bar */
 [role=tabpanel]{scroll-margin-top:60px}
+
+/* v26: four home buttons in a 2x2 grid */
+@media (min-width:641px){.hero-btns{display:grid;grid-template-columns:repeat(2,max-content)}.hero-btns .btn{justify-content:center;text-align:center}}
