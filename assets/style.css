@@ -431,3 +431,6 @@ a.stat span{color:var(--navy)}
 .jumpbar .tabs a[aria-current=true]{background:var(--navy-solid);color:#fff}
 .sec-anchor{scroll-margin-top:60px}
 .sec-anchor.band.tint+.sec-anchor.band:not(.tint),.sec-anchor.band:not(.tint)+.sec-anchor.band.tint{padding-top:clamp(28px,4vw,56px)}
+
+/* v22: award team leader names */
+.awards .who{display:inline-block;margin-left:6px;color:var(--muted);font-size:13px;white-space:nowrap}
