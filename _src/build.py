@@ -158,7 +158,7 @@ home = f"""
 <section class="band"><div class="wrap">
   <div class="intro">
     <div>
-      <h1>데이터를 향한 열정,<br>프로젝트로 증명합니다</h1>
+      <h1>함께하는 부원들이<br>프로젝트로 증명합니다</h1>
       <p>DF는 서울권 대학생들이 모여 데이터분석·AI 실전 프로젝트와 논문 작성을 함께하는 연합동아리입니다.</p>
       <div class="btns hero-btns"><a class="btn ghost" href="club.html">동아리 활동 알아보기 →</a><a class="btn ghost" href="program.html">단기 프로그램 알아보기 →</a><a class="btn" href="apply.html">2027 겨울 모집 안내 →</a><a class="btn ghost" href="awards.html">수상·논문 실적 보기 →</a></div>
     </div>
