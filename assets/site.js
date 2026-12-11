@@ -6,7 +6,7 @@
       const open = nav.classList.toggle('open');
       btn.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
-    nav.addEventListener('click', (e) => { if (e.target.closest('a')) { nav.classList.remove('open'); btn.setAttribute('aria-expanded','false'); } });
+    nav.addEventListener('click', (e) => { const a = e.target.closest('a'); if (a) { nav.classList.remove('open'); btn.setAttribute('aria-expanded','false'); if (a.closest('.sub')) a.blur(); } });
   }
   // D-day badges: data-deadline="2026-12-23T23:59" (local time)
   const today = new Date();

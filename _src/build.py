@@ -24,11 +24,21 @@ NAV = [
     ("qna.html", "Q&amp;A"),
 ]
 
+SUBNAV = {
+    "club.html": [("overview", "활동 개요"), ("awards", "수상·논문"), ("session", "정기 세션"),
+                  ("study", "세부 활동"), ("seminar-contest", "특강·공모전"), ("rules", "회비·회칙")],
+    "apply.html": [("recruit", "모집 안내"), ("evaluation", "평가 절차")],
+}
+
+def nav_item(h, t, fname):
+    cur = ' aria-current="page"' if h == fname else ""
+    if h not in SUBNAV:
+        return f'<a href="{h}"{cur}>{t}</a>'
+    subs = "".join(f'<a href="{h}#{i}">{n}</a>' for i, n in SUBNAV[h])
+    return f'<div class="has-sub"><a href="{h}"{cur}>{t}</a><div class="sub">{subs}</div></div>'
+
 def page(fname, title, body, desc="데이터분석·AI 연합동아리 DF(Data First) 공식 홈페이지"):
-    links = "".join(
-        f'<a href="{h}"{" aria-current=\"page\"" if h == fname else ""}>{t}</a>' for h, t in NAV
-    )
-    cta_cur = ' aria-current="page"' if fname == "apply.html" else ""
+    links = "".join(nav_item(h, t, fname) for h, t in NAV + [("apply.html", "지원하기")])
     html = f"""<!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -38,7 +48,7 @@ def page(fname, title, body, desc="데이터분석·AI 연합동아리 DF(Data F
 <meta name="description" content="{desc}">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/style.css?v=17">
+<link rel="stylesheet" href="assets/style.css?v=18">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B2XD9648JP"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-B2XD9648JP');</script>
 </head>
@@ -48,7 +58,7 @@ def page(fname, title, body, desc="데이터분석·AI 연합동아리 DF(Data F
   <div class="wrap">
     <a class="brand" href="index.html">{LOGO_INLINE}<span>DF<small>데이터분석·AI 연합동아리</small></span></a>
     <button class="menu-btn" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-    <nav class="nav" id="nav" aria-label="주 메뉴">{links}<a href="apply.html"{cta_cur}>지원하기</a></nav>
+    <nav class="nav" id="nav" aria-label="주 메뉴">{links}</nav>
   </div>
 </header>
 <main id="main">
@@ -67,7 +77,7 @@ def page(fname, title, body, desc="데이터분석·AI 연합동아리 DF(Data F
     <p class="copy">© 2023–2027 DF. All rights reserved.</p>
   </div>
 </footer>
-<script src="assets/site.js?v=10"></script>
+<script src="assets/site.js?v=11"></script>
 </body>
 </html>
 """
@@ -248,9 +258,10 @@ club = cover("DF 동아리 활동 안내",
 </div></section>
 """
 _cb = split_bands(club)
+_cb = [_cb[0], _cb[4], _cb[1], _cb[2], _cb[3], _cb[5]]
 club = club[:club.index('<section class="band')] + tabs(list(zip(
-    ["overview","session","study","seminar-contest","awards","rules"],
-    ["활동 개요","정기 세션","세부 활동(스터디·친목)","특강·공모전","수상·논문","회비·회칙"], _cb)))
+    ["overview","awards","session","study","seminar-contest","rules"],
+    ["활동 개요","수상·논문","정기 세션","세부 활동(스터디·친목)","특강·공모전","회비·회칙"], _cb)))
 page("club.html", "데이터분석 AI 연합동아리 DF - 동아리", club)
 
 # ---------------------------------------------------------------- program
