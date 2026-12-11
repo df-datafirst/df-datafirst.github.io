@@ -434,3 +434,6 @@ a.stat span{color:var(--navy)}
 
 /* v22: award team leader names */
 .awards .who{display:inline-block;margin-left:6px;color:var(--muted);font-size:13px;white-space:nowrap}
+
+/* v23: paper titles under award rows */
+.awards .paper{display:block;margin-top:3px;color:var(--muted);font-size:13px;line-height:1.5}
