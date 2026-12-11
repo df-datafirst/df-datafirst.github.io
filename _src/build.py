@@ -581,9 +581,9 @@ apply = cover("모집 안내",
     <h3 class="eval-h">단기 프로그램 「입문자를 위한 머신러닝」</h3>
     <p class="eval-part">평가 요소</p>
     <div class="grid3 eval-criteria">
-      <div class="card"><span class="num">01</span><h3>참여 가능 여부</h3><p>서울권에서 매주 대면 세션에 빠짐없이 참여할 수 있는지</p></div>
-      <div class="card"><span class="num">02</span><h3>기초 역량</h3><p>파이썬 기초 문법에 대한 이해와 사용 경험</p></div>
-      <div class="card"><span class="num">03</span><h3>학습 의지</h3><p>머신러닝·데이터분석을 꾸준히 배우려는 성실함과 동기</p></div>
+      <div class="card"><span class="num">01</span><h3>기본 자격</h3><p>매주 대면 세션에 빠짐없이 참여할 수 있고, 파이썬 기초 문법을 이해하고 있는지</p></div>
+      <div class="card"><span class="num">02</span><h3>학습 의지</h3><p>머신러닝·데이터분석을 꾸준히 배우려는 성실함과 동기</p></div>
+      <div class="card"><span class="num">03</span><h3>팀 활동 역량</h3><p>팀 실습 프로젝트를 함께 해 나갈 협업 태도</p></div>
     </div>
     <p class="eval-part">평가 절차</p>
     <ol class="eval-flow c3">
