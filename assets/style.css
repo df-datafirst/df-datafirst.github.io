@@ -412,3 +412,15 @@ a.stat span{color:var(--navy)}
   .sub a{font-size:15px;padding:9px 12px;margin:0;min-width:0;color:var(--muted)}
   .sub a:first-child{margin-top:0}.sub a:last-child{margin-bottom:0}
 }
+
+/* v19: home - why DF */
+.stats-cap{margin:0 0 10px;font-size:14px;font-weight:700;color:var(--navy)}
+.stats-cap span{font-weight:500;color:var(--muted)}
+.why{gap:16px}
+.why-card{position:relative}
+.why-card .num{display:block;font-size:28px;font-weight:800;color:var(--navy);opacity:.25;line-height:1;margin-bottom:10px;letter-spacing:-.02em}
+.why-card h3{margin:0 0 10px}
+.why-card ul{margin:0;padding:0;list-style:none}
+.why-card li{position:relative;padding-left:14px;margin-top:6px;color:var(--ink);font-size:15px;line-height:1.6}
+.why-card li::before{content:"";position:absolute;left:0;top:.7em;width:5px;height:5px;border-radius:50%;background:var(--navy)}
+@media (min-width:861px) and (max-width:1100px){.why{grid-template-columns:repeat(2,minmax(0,1fr))}}
