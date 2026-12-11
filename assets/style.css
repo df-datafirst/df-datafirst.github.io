@@ -447,3 +447,14 @@ a.stat span{color:var(--navy)}
 
 /* v26: four home buttons in a 2x2 grid */
 @media (min-width:641px){.hero-btns{display:grid;grid-template-columns:repeat(2,max-content)}.hero-btns .btn{justify-content:center;text-align:center}}
+
+/* v27: club overview - eligibility + bridge to the short program */
+.qual{display:grid;grid-template-columns:1.1fr 1fr;gap:18px;margin-top:clamp(28px,4vw,44px)}
+.qual>div{border:1px solid var(--line);border-radius:16px;padding:clamp(20px,2.6vw,28px)}
+.qual h3{margin:0 0 12px;font-size:19px}
+.qual .list{margin:0 0 14px}
+.qual .more{font-weight:700;font-size:15px}
+.qual-bridge{background:var(--tint);border-color:transparent!important}
+.qual-bridge .tag{display:inline-block;margin:0 0 8px;padding:3px 10px;border-radius:999px;background:var(--navy-solid);color:#fff;font-size:12.5px;font-weight:700}
+.qual-bridge p{margin:0 0 16px}
+@media (max-width:760px){.qual{grid-template-columns:1fr}}
