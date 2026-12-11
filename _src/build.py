@@ -17,6 +17,7 @@ SHEET = "https://docs.google.com/spreadsheets/d/1xHXDq-48LGXzBDFNHT0aXztTbpcf0U6
 
 NAV = [
     ("club.html", "동아리"),
+    ("awards.html", "수상·논문"),
     ("program.html", "단기 프로그램"),
     ("projects.html", "주요 프로젝트"),
     ("seminar.html", "선배 특강"),
@@ -165,7 +166,7 @@ home = f"""
     <p class="stats-cap">설립 후 3년간의 주요 성과 <span>(2023.03~)</span></p>
     <div class="stats">
       <a class="stat" href="projects.html"><b>150+</b><span>누적 진행 프로젝트 →</span><em>2026.11 기준</em></a>
-      <a class="stat" href="club.html#awards"><b>35+</b><span>공모전 수상·논문 게재 →</span><em>2024년부터 집계</em></a>
+      <a class="stat" href="awards.html"><b>35+</b><span>공모전 수상·논문 게재 →</span><em>2024년부터 집계</em></a>
       <div class="stat"><b>150+</b><span>역대 부원</span><em>누적</em></div>
     </div>
     </div>
@@ -182,7 +183,7 @@ home = f"""
   <div class="logo-panel"><img src="img/logo-navy.svg" alt="DF 로고" loading="lazy"><p><b>DF</b><span>Since 2023.03.23</span></p></div>
 </div></section>
 
-<section class="band tint"><div class="wrap">
+<section class="band"><div class="wrap">
   <h2 class="sec-title">DF가 빠르게 성과를 내는 이유</h2>
   <p class="eval-sub">설립 3년 만에 150개 이상의 프로젝트와 35회 이상의 수상·논문 게재를 만든 DF만의 방식입니다.</p>
   <div class="grid3 why">
@@ -193,7 +194,7 @@ home = f"""
     <article class="card why-card"><span class="num">05</span><h3>친목이 곧 네트워크</h3><ul><li>프로젝트별 뒤풀이와 연 2회 MT 등 친목 활동이 있습니다. (OT 날 첫 뒤풀이 외 자유 참여)</li><li>함께 프로젝트하고 어울리며 친해진 사이가 동아리 활동 이후에도 이어져, 대회·취업·진학 정보를 편하게 묻고 나누는 네트워크가 됩니다.</li></ul></article>
     <article class="card why-card"><span class="num">06</span><h3>취업·대학원 진학까지 연결</h3><ul><li>학생 동아리에서는 흔치 않은 논문 공동 작성과 학회 투고, 게재 승인에 도전합니다.</li><li>현직자와 대학원에 진학한 선배를 초청해 매달 특강을 엽니다.</li><li>동아리에서 친해진 선배와 동기들이 먼저 취업하거나 진학한 뒤, 준비 과정과 경험을 나누며 직접 도와주는 경우가 많습니다.</li></ul></article>
   </div>
-  <div class="btns" style="margin-top:26px"><a class="btn" href="club.html">동아리 활동 자세히 보기 →</a><a class="btn ghost" href="club.html#awards">수상·논문 실적 보기 →</a></div>
+  <div class="btns" style="margin-top:26px"><a class="btn" href="club.html">동아리 활동 자세히 보기 →</a><a class="btn ghost" href="awards.html">수상·논문 실적 보기 →</a></div>
 </div></section>
 """
 
@@ -608,12 +609,17 @@ apply = apply[:apply.index('<section class="band')] + tabs([
 ])
 page("apply.html", "데이터분석 AI 연합동아리 DF - 지원하기", apply)
 
-# home: awards right after the intro
-_about_at = home.index('<section class="band tint"><div class="wrap grid2" style="align-items:center">')
-home = (home[:_about_at]
-        + awards_band("tint", "수상 · 논문 실적", "2025년부터 2026년까지 DF 부원들이 팀을 이뤄 거둔 공모전 수상과 논문 게재 실적입니다.")
-        + home[_about_at:].replace('<section class="band tint"><div class="wrap grid2" style="align-items:center">', '<section class="band"><div class="wrap grid2" style="align-items:center">', 1))
 page("index.html", "데이터분석 AI 연합동아리 DF", home)
+
+# ---------------------------------------------------------------- awards
+awards_page = cover("수상 · 논문 실적",
+    "DF 부원들이 정기 세션의 실전 프로젝트와 공모전 활동으로 거둔 수상과 논문 게재 실적입니다. 2024년부터 35회 이상의 수상·논문 게재를 이어 오고 있습니다.") + f"""
+<section class="band"><div class="wrap">
+{AWARDS_GRID}
+  <div class="btns" style="margin-top:26px"><a class="btn" href="projects.html">주요 프로젝트 보기 →</a><a class="btn ghost" href="club.html">동아리 활동 알아보기 →</a></div>
+</div></section>
+"""
+page("awards.html", "데이터분석 AI 연합동아리 DF - 수상·논문", awards_page)
 
 import datetime
 TODAY = datetime.date.today()
