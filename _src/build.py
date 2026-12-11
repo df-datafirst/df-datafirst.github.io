@@ -182,7 +182,7 @@ home = f"""
   <div class="logo-panel"><img src="img/logo-navy.svg" alt="DF 로고" loading="lazy"><p><b>DF</b><span>Since 2023.03.23</span></p></div>
 </div></section>
 
-<section class="band"><div class="wrap">
+<section class="band tint"><div class="wrap">
   <h2 class="sec-title">DF가 빠르게 성과를 내는 이유</h2>
   <p class="eval-sub">설립 3년 만에 150개 이상의 프로젝트와 35회 이상의 수상·논문 게재를 만든 DF만의 방식입니다.</p>
   <div class="grid3 why">
@@ -195,9 +195,7 @@ home = f"""
   </div>
   <div class="btns" style="margin-top:26px"><a class="btn" href="club.html">동아리 활동 자세히 보기 →</a><a class="btn ghost" href="club.html#awards">수상·논문 실적 보기 →</a></div>
 </div></section>
-{awards_band("tint", "수상 · 논문 실적", "2025년부터 2026년까지 DF 부원들이 팀을 이뤄 거둔 공모전 수상과 논문 게재 실적입니다.")}
 """
-page("index.html", "데이터분석 AI 연합동아리 DF", home)
 
 # ---------------------------------------------------------------- club
 club = cover("DF 동아리 활동 안내",
@@ -605,10 +603,17 @@ apply = cover("모집 안내",
 """
 _ab = split_bands(apply)
 apply = apply[:apply.index('<section class="band')] + tabs([
-    ("recruit", "모집 안내", _ab[0] + awards_band("tint", "DF 수상 · 논문 실적", "2025년부터 2026년까지 DF 부원들이 정기 세션과 공모전 활동으로 거둔 실적입니다. 다음 실적의 주인공이 되어 보세요.") + _ab[2]),
+    ("recruit", "모집 안내", _ab[0] + _ab[2]),
     ("evaluation", "평가 절차", _ab[1]),
 ])
 page("apply.html", "데이터분석 AI 연합동아리 DF - 지원하기", apply)
+
+# home: awards right after the intro
+_about_at = home.index('<section class="band tint"><div class="wrap grid2" style="align-items:center">')
+home = (home[:_about_at]
+        + awards_band("tint", "수상 · 논문 실적", "2025년부터 2026년까지 DF 부원들이 팀을 이뤄 거둔 공모전 수상과 논문 게재 실적입니다.")
+        + home[_about_at:].replace('<section class="band tint"><div class="wrap grid2" style="align-items:center">', '<section class="band"><div class="wrap grid2" style="align-items:center">', 1))
+page("index.html", "데이터분석 AI 연합동아리 DF", home)
 
 import datetime
 TODAY = datetime.date.today()
