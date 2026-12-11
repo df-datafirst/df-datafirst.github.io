@@ -48,7 +48,7 @@ def page(fname, title, body, desc="데이터분석·AI 연합동아리 DF(Data F
 <meta name="description" content="{desc}">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/style.css?v=24">
+<link rel="stylesheet" href="assets/style.css?v=25">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B2XD9648JP"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-B2XD9648JP');</script>
 </head>
@@ -305,7 +305,7 @@ club = cover("DF 동아리 활동 안내",
 """
 _cb = split_bands(club)
 _cb = [_cb[0], _cb[4], _cb[1], _cb[2], _cb[3], _cb[5]]
-club = club[:club.index('<section class="band')] + anchors(list(zip(
+club = club[:club.index('<section class="band')] + tabs(list(zip(
     ["overview","awards","session","study","seminar-contest","rules"],
     ["활동 개요","수상·논문","정기 세션","세부 활동","특강·공모전","회비·회칙"], _cb)))
 page("club.html", "데이터분석 AI 연합동아리 DF - 동아리", club)
