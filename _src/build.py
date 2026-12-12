@@ -113,7 +113,7 @@ AWARDS_GRID = """  <div class="grid2">
       <table class="awards">
         <tr><th>가을</th><td class="k">논문 게재</td><td>KSC 학술대회 <span class="who">이민서 외</span></td></tr>
         <tr><th></th><td class="k">논문 게재</td><td>KSC 학술대회 <span class="who">한유승 외</span></td></tr>
-        <tr><th></th><td class="k">논문 게재</td><td>KSC 학술대회 <span class="who">박준형 외</span></td></tr>
+        <tr><th></th><td class="k">논문 게재</td><td>KSC 학술대회 <span class="who">박준형 외</span><span class="paper">정책 탐색 강화학습 기반 적응형 디스패칭 규칙 접근법: 설비 고장이 있는 흐름공정 스케줄링</span></td></tr>
         <tr class="gap"><th>여름</th><td class="k">우수상</td><td>도서관 데이터 활용 공모전 <span class="who">강주영 외</span></td></tr>
         <tr class="gap"><th>봄</th><td class="k">우수상</td><td>한국경영컨설팅학회 경진대회 <span class="who">박예인 외</span></td></tr>
         <tr><th></th><td class="k">우수상</td><td>한국경영컨설팅학회 경진대회 <span class="who">장윤영 외</span></td></tr>
