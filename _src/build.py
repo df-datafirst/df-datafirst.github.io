@@ -38,7 +38,51 @@ def nav_item(h, t, fname):
     subs = "".join(f'<a href="{h}#{i}">{n}</a>' for i, n in SUBNAV[h])
     return f'<div class="has-sub"><a href="{h}"{cur}>{t}</a><div class="sub">{subs}</div></div>'
 
-def page(fname, title, body, desc="데이터분석·AI 연합동아리 DF(Data First) 공식 홈페이지"):
+SITE = "https://www.dfisdatafirst.com/"
+DESCS = {
+    "index.html": "DF(Data First)는 2023년 3월 설립된 서울권 대학생 데이터분석·AI 연합동아리입니다. 매주 정기 세션에서 실전 프로젝트, 연습 프로젝트, 논문 작성을 진행하며 공모전 수상과 학회 논문 게재 실적을 쌓고 있습니다.",
+    "club.html": "데이터분석·AI 연합동아리 DF의 활동 소개. 매주 목요일 정기 세션(실전·연습 프로젝트, 논문 작성), 스터디·친목 세부 활동, 선배 특강·공모전 등 기타 활동, 회비와 회칙을 안내합니다.",
+    "awards.html": "DF 부원들이 정기 세션을 비롯한 DF 공식 활동을 통해 거둔 데이터분석·AI 공모전 수상과 학회 논문 게재 실적(2025–2026).",
+    "projects.html": "데이터분석·AI 연합동아리 DF 부원들이 정기 세션에서 진행한 주요 데이터분석·머신러닝 프로젝트를 소개합니다.",
+    "seminar.html": "현직자와 대학원에 진학한 선배를 초청해 진행하는 DF 선배 특강의 연사와 내용을 소개합니다.",
+    "program.html": "데이터분석·머신러닝 입문자를 위한 DF 단기 프로그램 「입문자를 위한 머신러닝」 안내. 머신러닝 핵심 개념부터 팀 프로젝트까지 경험합니다.",
+    "schedule.html": "데이터분석·AI 연합동아리 DF의 시즌 흐름과 정기 세션 일정표.",
+    "qna.html": "DF 지원 자격, 선발 기준, 출석, 활동 기간, 회비 등 데이터분석·AI 연합동아리 DF에 대해 자주 묻는 질문과 답변.",
+    "apply.html": "데이터분석·AI 연합동아리 DF 2027 겨울 시즌 신입 부원 및 단기 프로그램 모집 안내, 평가 절차와 중복 지원 안내.",
+}
+ORG_LD = {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "DF (Data First)",
+    "alternateName": ["DF", "Data First", "데이터분석·AI 연합동아리 DF", "데이터분석 AI 연합동아리 DF"],
+    "url": SITE,
+    "logo": SITE + "img/logo.png",
+    "image": SITE + "img/og.jpg",
+    "description": DESCS["index.html"],
+    "foundingDate": "2023-03-23",
+    "areaServed": "서울",
+    "knowsAbout": ["데이터분석", "인공지능", "머신러닝", "딥러닝", "공모전", "학술 논문"],
+    "sameAs": [INSTA],
+}
+
+def page(fname, title, body, desc=None, extra_head=""):
+    import json, html as _h
+    desc = desc or DESCS.get(fname, DESCS["index.html"])
+    url = SITE if fname == "index.html" else SITE + fname
+    t_plain = _h.unescape(title)
+    head_seo = f"""<link rel="canonical" href="{url}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DF (Data First)">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="{_h.escape(t_plain)}">
+<meta property="og:description" content="{_h.escape(desc)}">
+<meta property="og:url" content="{url}">
+<meta property="og:image" content="{SITE}img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{json.dumps(ORG_LD, ensure_ascii=False)}</script>
+{extra_head}"""
     links = "".join(nav_item(h, t, fname) for h, t in NAV + [("apply.html", "지원하기")])
     html = f"""<!DOCTYPE html>
 <html lang="ko">
@@ -47,6 +91,7 @@ def page(fname, title, body, desc="데이터분석·AI 연합동아리 DF(Data F
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{desc}">
+{head_seo}
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="assets/style.css?v=38">
@@ -705,6 +750,9 @@ page("schedule.html", "데이터분석 AI 연합동아리 DF - 일정", schedule
 
 # ---------------------------------------------------------------- qna
 faq = [
+    ("DF는 어떤 동아리인가요?",
+     """<p>DF(Data First)는 2023년 3월 설립된 <strong>서울권 대학생 데이터분석·AI 연합동아리</strong>입니다. 여러 대학 학생들이 모여 매주 목요일 정기 세션에서 실전 프로젝트, 연습 프로젝트, 논문 작성 중 하나를 팀으로 진행합니다.</p>
+<p>설립 이후 150개 이상의 프로젝트를 진행했고, 2024년부터 부원들이 35회 이상의 공모전 수상과 학회 논문 게재를 이뤄 왔습니다. 정기 세션 외에도 스터디·친목 테마, 현직자·대학원 선배 특강, 공모전 참가 등 다양한 활동을 함께합니다. 데이터분석 입문자를 위한 단기 프로그램 「입문자를 위한 머신러닝」도 따로 운영합니다.</p>"""),
     ("지원 자격은 어떻게 되나요?",
      """<p>서울권에서 활동할 수 있는 대학생(재·휴학생) 중 데이터분석과 AI에 관심 있는 분을 모집합니다. 정기 세션은 방학 중 매주 목요일 17시, 학기 중 매주 목요일 19시에 진행되며, 이 시간에 참여할 수 있고 최소 6개월 이상 성실히 활동할 수 있어야 합니다. 파이썬으로 데이터분석·AI 프로젝트에 바로 참여할 수 있는 역량이 있다면 지원할 수 있습니다.</p>
 <p>아직 역량이 부족하다고 느낀다면 파이썬 기본 문법과 데이터분석·머신러닝 기초를 먼저 공부한 뒤 지원하는 것을 추천합니다. 혼자 공부하기 어렵다면 DF에서 운영하는 <a href="program.html">「입문자를 위한 머신러닝」</a>을 수료한 뒤 지원하시기 바랍니다. 자세한 자격은 모집 공고에서도 확인할 수 있습니다.</p>"""),
@@ -737,5 +785,69 @@ faq_html = "".join(f'<details{" open" if i == 0 else ""}><summary>{q}</summary><
 qna = cover("자주 묻는 질문", "지원 자격, 출석, 활동 기간처럼 자주 받는 질문을 모았습니다. 더 궁금한 점은 카카오톡 오픈채팅으로 문의하시기 바랍니다.") + f"""
 <section class="band"><div class="wrap"><div class="faq">{faq_html}</div></div></section>
 """
-page("qna.html", "데이터분석 AI 연합동아리 DF - Q&amp;A", qna)
+def _plain(h):
+    import html as _h
+    return re.sub(r"\s+", " ", _h.unescape(re.sub(r"<[^>]+>", "", h))).strip()
+import json as _json
+_faq_ld = {"@context": "https://schema.org", "@type": "FAQPage",
+           "mainEntity": [{"@type": "Question", "name": _plain(q),
+                           "acceptedAnswer": {"@type": "Answer", "text": _plain(a)}} for q, a in faq]}
+page("qna.html", "데이터분석 AI 연합동아리 DF - Q&amp;A", qna,
+     extra_head=f'<script type="application/ld+json">{_json.dumps(_faq_ld, ensure_ascii=False)}</script>')
 print("built", sorted(p.name for p in OUT.glob("*.html")))
+
+# ---------------------------------------------------------------- search engines & AI
+import datetime as _dt
+_today = _dt.date.today().isoformat()
+_pages = ["index.html", "club.html", "awards.html", "projects.html", "seminar.html",
+          "program.html", "schedule.html", "qna.html", "apply.html"]
+(OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
+    f"  <url><loc>{SITE if p == 'index.html' else SITE + p}</loc><lastmod>{_today}</lastmod></url>\n" for p in _pages) + "</urlset>\n")
+(OUT / "robots.txt").write_text(f"""User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: {SITE}sitemap.xml
+""")
+(OUT / "llms.txt").write_text(f"""# DF (Data First) — 데이터분석·AI 연합동아리
+
+> {DESCS["index.html"]}
+
+## 기본 정보
+- 이름: DF (Data First), 데이터분석·AI 연합동아리 DF
+- 설립: 2023년 3월 23일
+- 대상: 서울권에서 오프라인 활동이 가능한 대학생 (재학·휴학 무관, 여러 대학 연합)
+- 정기 세션: 매주 목요일 (방학 17:00 / 학기 19:00, 약 2시간), 서울 소재 대학교 강의실 또는 강남역 스터디룸 (대면)
+- 정기 세션 활동: 실전 프로젝트, 연습 프로젝트, 논문 작성 중 1개를 팀으로 진행
+- 세부 활동(필수): 스터디 테마 또는 친목 테마 중 1개 이상
+- 기타 활동(선택): 선배 특강(월 1회), 공모전 참가, 뒤풀이, MT
+- 실적: 누적 프로젝트 150개 이상, 2024년부터 공모전 수상·논문 게재 35회 이상, 역대 부원 150명 이상
+- 단기 프로그램: 입문자를 위한 머신러닝 (동아리와 별도 운영)
+- 인스타그램: {INSTA}
+- 문의: 카카오톡 오픈채팅 {KAKAO}
+
+## 페이지
+- [홈]({SITE}): 동아리 소개와 주요 성과
+- [동아리 활동]({SITE}club.html): 정기 세션, 세부 활동, 기타 활동, 회비·회칙
+- [수상·논문]({SITE}awards.html): 공모전 수상과 학회 논문 게재 실적
+- [주요 프로젝트]({SITE}projects.html): 부원들이 진행한 대표 프로젝트
+- [선배 특강]({SITE}seminar.html): 현직자·대학원 선배 초청 특강
+- [단기 프로그램]({SITE}program.html): 입문자를 위한 머신러닝
+- [일정]({SITE}schedule.html): 시즌 흐름과 정기 세션 일정
+- [Q&A]({SITE}qna.html): 자주 묻는 질문
+- [지원하기]({SITE}apply.html): 모집 안내와 평가 절차
+""")

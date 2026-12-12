@@ -1,0 +1,27 @@
+# DF (Data First) — 데이터분석·AI 연합동아리
+
+> DF(Data First)는 2023년 3월 설립된 서울권 대학생 데이터분석·AI 연합동아리입니다. 매주 정기 세션에서 실전 프로젝트, 연습 프로젝트, 논문 작성을 진행하며 공모전 수상과 학회 논문 게재 실적을 쌓고 있습니다.
+
+## 기본 정보
+- 이름: DF (Data First), 데이터분석·AI 연합동아리 DF
+- 설립: 2023년 3월 23일
+- 대상: 서울권에서 오프라인 활동이 가능한 대학생 (재학·휴학 무관, 여러 대학 연합)
+- 정기 세션: 매주 목요일 (방학 17:00 / 학기 19:00, 약 2시간), 서울 소재 대학교 강의실 또는 강남역 스터디룸 (대면)
+- 정기 세션 활동: 실전 프로젝트, 연습 프로젝트, 논문 작성 중 1개를 팀으로 진행
+- 세부 활동(필수): 스터디 테마 또는 친목 테마 중 1개 이상
+- 기타 활동(선택): 선배 특강(월 1회), 공모전 참가, 뒤풀이, MT
+- 실적: 누적 프로젝트 150개 이상, 2024년부터 공모전 수상·논문 게재 35회 이상, 역대 부원 150명 이상
+- 단기 프로그램: 입문자를 위한 머신러닝 (동아리와 별도 운영)
+- 인스타그램: https://www.instagram.com/df_datafirst
+- 문의: 카카오톡 오픈채팅 https://open.kakao.com/o/simtKy9e
+
+## 페이지
+- [홈](https://www.dfisdatafirst.com/): 동아리 소개와 주요 성과
+- [동아리 활동](https://www.dfisdatafirst.com/club.html): 정기 세션, 세부 활동, 기타 활동, 회비·회칙
+- [수상·논문](https://www.dfisdatafirst.com/awards.html): 공모전 수상과 학회 논문 게재 실적
+- [주요 프로젝트](https://www.dfisdatafirst.com/projects.html): 부원들이 진행한 대표 프로젝트
+- [선배 특강](https://www.dfisdatafirst.com/seminar.html): 현직자·대학원 선배 초청 특강
+- [단기 프로그램](https://www.dfisdatafirst.com/program.html): 입문자를 위한 머신러닝
+- [일정](https://www.dfisdatafirst.com/schedule.html): 시즌 흐름과 정기 세션 일정
+- [Q&A](https://www.dfisdatafirst.com/qna.html): 자주 묻는 질문
+- [지원하기](https://www.dfisdatafirst.com/apply.html): 모집 안내와 평가 절차
