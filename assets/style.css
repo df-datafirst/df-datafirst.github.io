@@ -566,3 +566,8 @@ a.tier-body:hover .act.main{box-shadow:0 6px 18px rgba(30,50,130,.25)}
 .orbit .o1{left:16.4%;top:73.5%}
 .orbit .o2{top:91%}
 .orbit .o3{left:83.6%;top:73.5%}
+/* v34: four outer bubbles around the ring */
+.orbit .o1{left:10.4%;top:39.4%}
+.orbit .o2{left:21%;top:79%}
+.orbit .o3{left:79%;top:79%}
+.orbit .o4{left:89.6%;top:39.4%}

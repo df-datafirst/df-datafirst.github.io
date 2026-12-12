@@ -49,7 +49,7 @@ def page(fname, title, body, desc="데이터분석·AI 연합동아리 DF(Data F
 <meta name="description" content="{desc}">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/style.css?v=33">
+<link rel="stylesheet" href="assets/style.css?v=34">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B2XD9648JP"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-B2XD9648JP');</script>
 </head>
@@ -112,7 +112,7 @@ AWARDS_GRID = """  <div class="grid2">
       <h3>2026</h3>
       <table class="awards">
         <tr><th>가을</th><td class="k">논문 게재</td><td>KSC 학술대회 <span class="who">이민서, 강주영, 나이현, 류현주, 오윤지</span></td></tr>
-        <tr><th></th><td class="k">논문 게재</td><td>KSC 학술대회 <span class="who">한유승, 이윤슬, 김한솜</span></td></tr>
+        <tr><th></th><td class="k">논문 게재</td><td>KSC 학술대회 <span class="who">한유승, 이윤슬, 김한솜</span><span class="paper">제한된 미세조정 예산에서 시계열 파운데이션 모델의 Zero-Shot-Few-Shot 성능 전환 구간 분석</span></td></tr>
         <tr><th></th><td class="k">논문 게재</td><td>KSC 학술대회 <span class="who">박준형 외</span><span class="paper">정책 탐색 강화학습 기반 적응형 디스패칭 규칙 접근법: 설비 고장이 있는 흐름공정 스케줄링</span></td></tr>
         <tr class="gap"><th>여름</th><td class="k">우수상</td><td>도서관 데이터 활용 공모전 <span class="who">강주영 외</span></td></tr>
         <tr class="gap"><th>봄</th><td class="k">우수상</td><td>한국경영컨설팅학회 경진대회 <span class="who">박예인 외</span></td></tr>
@@ -121,7 +121,7 @@ AWARDS_GRID = """  <div class="grid2">
         <tr><th></th><td class="k">논문 게재</td><td>ASK 학술대회 <span class="who">이채연, 최민정, 김효영</span><span class="paper">한국어 경어 체계와 사회적 위계가 LLM 아첨 행동에 미치는 영향 분석</span></td></tr>
         <tr><th></th><td class="k">포스터 논문</td><td>산재보험패널 학술대회 <span class="who">손단하, 허재희, 황사현</span><span class="paper">산재 노동자의 경제적 복귀 경로 유형화와 결정요인 분석</span></td></tr>
         <tr><th></th><td class="k">포스터 논문</td><td>산재보험패널 학술대회 <span class="who">김연비, 신아영, 김민주, 김지선, 설정석</span><span class="paper">원소속 복귀 후 직종·고용형태에 따른 소득 변화 차이 분석</span></td></tr>
-        <tr><th></th><td class="k">포스터 논문</td><td>산재보험패널 학술대회 <span class="who">한유승 외</span></td></tr>
+        <tr><th></th><td class="k">포스터 논문</td><td>산재보험패널 학술대회 <span class="who">한유승, 이윤슬, 심지원, 황인철, 나서윤</span><span class="paper">산재근로자의 직업 복귀 유형 비교와 소요 기간 예측 모델 구축: AFT 기반 머신러닝 모델과 SHAP 알고리즘을 통한 요인 분석을 중심으로</span></td></tr>
         <tr class="gap"><th>겨울</th><td class="k">장려상</td><td>AI 트레이딩 챌린지 <span class="who">한유승 외</span></td></tr>
       </table>
     </div>
@@ -213,9 +213,10 @@ club = cover("DF 동아리 활동 안내",
       <a class="bub b2 s1" href="#study">스터디<br>테마</a>
       <a class="bub b2 s2" href="#study">친목<br>테마</a>
       <span class="tag-one">둘 중 1개 이상</span>
-      <a class="bub b3 o1" href="#study">친목</a>
-      <a class="bub b3 o2" href="#seminar-contest">선배<br>특강</a>
-      <a class="bub b3 o3" href="#seminar-contest">공모전</a>
+      <a class="bub b3 o1" href="#study">뒤풀이</a>
+      <a class="bub b3 o2" href="#study">MT</a>
+      <a class="bub b3 o3" href="#seminar-contest">선배<br>특강</a>
+      <a class="bub b3 o4" href="#seminar-contest">선택<br>공모전</a>
     </div>
     <div class="orbit-legend">
       <a class="lg l1" href="#session">
@@ -232,7 +233,7 @@ club = cover("DF 동아리 활동 안내",
       <a class="lg l3" href="#seminar-contest">
         <span class="dot"></span>
         <div><h3>기타 활동 <small>선택 · 상시 진행</small></h3>
-        <p><b>친목</b> 뒤풀이(OT·프로젝트 종료마다), MT(연 2회)<br><b>선배 특강</b> 정기 세션 시간에 월 1회<br><b>공모전</b> 좋은 공모전이 있으면 팀을 나눠 단체로 도전</p></div>
+        <p><b>뒤풀이</b> OT와 프로젝트가 끝날 때마다<br><b>MT</b> 1년에 두 번<br><b>선배 특강</b> 정기 세션 시간에 월 1회<br><b>선택 공모전</b> 좋은 공모전이 있으면 팀을 나눠 단체로 도전</p></div>
       </a>
       <p class="small fee">회비 시즌당 약 2~3만 원 · <a class="jump" href="#rules">회비·회칙 보기</a></p>
     </div>
