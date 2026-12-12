@@ -49,7 +49,7 @@ def page(fname, title, body, desc="데이터분석·AI 연합동아리 DF(Data F
 <meta name="description" content="{desc}">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/style.css?v=31">
+<link rel="stylesheet" href="assets/style.css?v=33">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B2XD9648JP"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-B2XD9648JP');</script>
 </head>
@@ -202,52 +202,41 @@ home = f"""
 club = cover("DF 동아리 활동 안내",
     "매 시즌 약 30명의 부원들이 팀을 이뤄 실전·연습 프로젝트와 논문을 진행하고, 스터디와 친목 활동으로 함께 성장합니다.") + f"""
 <section class="band"><div class="wrap">
-  <h2 class="sec-title">DF 활동 구조</h2>
-  <div class="actmap">
-    <div class="tier t1">
-      <div class="tier-label"><span class="pill solid">필수</span><b>정규 활동</b><em>고정된 시간</em></div>
-      <a class="tier-body one" href="#session">
-        <div class="act main">
-          <h3>정기 세션</h3>
-          <p class="when">매주 목요일 · 방학 17:00 / 학기 19:00 · 약 2시간 · 대면</p>
-          <div class="chips"><span>실전 프로젝트</span><span>연습 프로젝트</span><span>논문 작성</span></div>
-        </div>
+  <h2 class="sec-title">활동 한눈에 보기</h2>
+  <p class="lead-s">DF의 활동은 <strong>정기 세션</strong>을 중심으로, 필수로 참여하는 <strong>세부 활동</strong>과 자유롭게 참여하는 <strong>기타 활동</strong>으로 이루어집니다.</p>
+  <div class="orbit-wrap">
+    <div class="orbit" role="img" aria-label="가운데 정기 세션, 그 바깥에 세부 활동, 가장 바깥에 기타 활동이 있는 동심원 그림">
+      <div class="ring r3"></div><div class="ring r2"></div>
+      <a class="ring r1" href="#session"><b>정기 세션</b><span>필수 · 매주 목요일</span></a>
+      <div class="rtitle t3"><b>기타 활동</b><span>선택 · 상시 진행</span></div>
+      <div class="rtitle t2"><b>세부 활동</b><span>필수 · 자율 일정</span></div>
+      <a class="bub b2 s1" href="#study">스터디<br>테마</a>
+      <a class="bub b2 s2" href="#study">친목<br>테마</a>
+      <span class="tag-one">둘 중 1개 이상</span>
+      <a class="bub b3 o1" href="#study">친목</a>
+      <a class="bub b3 o2" href="#seminar-contest">선배<br>특강</a>
+      <a class="bub b3 o3" href="#seminar-contest">공모전</a>
+    </div>
+    <div class="orbit-legend">
+      <a class="lg l1" href="#session">
+        <span class="dot"></span>
+        <div><h3>정기 세션 <small>필수 · 고정된 시간</small></h3>
+        <p>매주 목요일 · 방학 17:00 / 학기 19:00 (약 2시간)<br>서울 소재 대학교 강의실 또는 강남역 스터디룸 (대면)</p>
+        <p class="chips"><span>실전 프로젝트</span><span>연습 프로젝트</span><span>논문 작성</span></p></div>
       </a>
-    </div>
-    <div class="tier t2">
-      <div class="tier-label"><span class="pill line">필수</span><b>세부 활동</b><em>고정된 시간 없음</em></div>
-      <div class="tier-body">
-        <p class="rule">둘 중 <strong>최소 1개</strong> 참여 · 조별로 일정을 정해 진행</p>
-        <div class="pair">
-          <a class="act" href="#study"><h3>스터디 테마</h3><p>관심사가 비슷한 부원들끼리 조를 이뤄 진행 · 월 1회 활동 보고서</p></a>
-          <span class="or">또는</span>
-          <a class="act" href="#study"><h3>친목 테마</h3><p>보드게임·영화·맛집 등 관심 있는 테마를 골라 함께 활동</p></a>
-        </div>
-      </div>
-    </div>
-    <div class="tier t3">
-      <div class="tier-label"><span class="pill gray">선택</span><b>기타 활동</b><em>상시 진행</em></div>
-      <div class="tier-body three">
-        <a class="act" href="#study"><h3>친목</h3><p>뒤풀이: OT·프로젝트가 끝날 때마다<br>MT: 1년에 두 번</p></a>
-        <a class="act" href="#seminar-contest"><h3>선배 특강</h3><p>현직자·대학원 진학 선배 초청<br>정기 세션 시간에 월 1회</p></a>
-        <a class="act" href="#seminar-contest"><h3>공모전</h3><p>좋은 공모전이 있으면 팀을 나눠 단체로 도전</p></a>
-      </div>
+      <a class="lg l2" href="#study">
+        <span class="dot"></span>
+        <div><h3>세부 활동 <small>필수 · 고정된 시간 없음</small></h3>
+        <p>스터디 테마 또는 친목 테마 중 <strong>최소 1개</strong>에 참여합니다. 조별로 일정을 정해 진행합니다.</p></div>
+      </a>
+      <a class="lg l3" href="#seminar-contest">
+        <span class="dot"></span>
+        <div><h3>기타 활동 <small>선택 · 상시 진행</small></h3>
+        <p><b>친목</b> 뒤풀이(OT·프로젝트 종료마다), MT(연 2회)<br><b>선배 특강</b> 정기 세션 시간에 월 1회<br><b>공모전</b> 좋은 공모전이 있으면 팀을 나눠 단체로 도전</p></div>
+      </a>
+      <p class="small fee">회비 시즌당 약 2~3만 원 · <a class="jump" href="#rules">회비·회칙 보기</a></p>
     </div>
   </div>
-  <div class="grid2" style="margin-top:clamp(36px,5vw,56px)">
-  <div class="prose">
-    <h2 class="sec-title">활동 한눈에 보기</h2>
-    <p>필수로 참여하는 <a class="jump" href="#session">정기 세션</a>에서는 희망하는 활동 형태와 관심사를 고려해 팀을 구성합니다. 각 팀은 목표에 따라 <strong>실전·연습 프로젝트</strong>를 수행하거나 <strong>논문 작성</strong>을 진행하며, 공모전·경진대회 수상과 학술적 역량 강화를 함께 목표로 합니다.</p>
-    <p>모든 부원은 정기 세션 외에도 매 시즌 최소 한 가지 <a class="jump" href="#study">세부 활동(스터디 또는 친목 테마)</a>에 참여합니다.</p>
-  </div>
-  <dl class="sheet">
-    <dt><a class="jump" href="#session">정기 세션</a></dt><dd>실전 프로젝트 · 연습 프로젝트 · 논문 작성</dd>
-    <dt>정기 세션 시간</dt><dd>매주 목요일 · 방학 17:00 / 학기 19:00 (약 2시간)</dd>
-    <dt>장소</dt><dd>서울 소재 대학교 강의실 또는 강남역 스터디룸 (대면)</dd>
-    <dt><a class="jump" href="#study">세부 활동</a></dt><dd>스터디 또는 친목 테마 중 1개 이상</dd>
-    <dt><a class="jump" href="#rules">회비</a></dt><dd>시즌당 약 2~3만 원</dd>
-  </dl>
-</div>
   <div class="qual">
     <div class="qual-main">
       <h3>지원 자격</h3>
