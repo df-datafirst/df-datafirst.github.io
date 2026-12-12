@@ -462,3 +462,6 @@ a.stat span{color:var(--navy)}
 /* v28: gold award button */
 .btn.award{background:#fff6d4;color:#7a5c00;border-color:#efcb4f}
 .btn.award:hover{background:#ffeaa0;border-color:#d9a800}
+
+/* v29: wrapped member names align with the event name */
+.awards .who{margin-left:0}
