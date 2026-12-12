@@ -148,3 +148,9 @@
     show(i); lb.querySelector('.lb-close').focus();
   }
 }
+
+// Q&A: opening one answer closes the others
+document.querySelectorAll('details').forEach(d => d.addEventListener('toggle', () => {
+  if (!d.open) return;
+  document.querySelectorAll('details[open]').forEach(o => { if (o !== d) o.open = false; });
+}));
