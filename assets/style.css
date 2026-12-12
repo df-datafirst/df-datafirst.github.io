@@ -440,7 +440,7 @@ a.stat span{color:var(--navy)}
 
 /* v24: paper titles stand apart from member names */
 .awards .paper{display:block;margin-top:8px;padding:7px 12px;border-left:3px solid var(--navy);border-radius:0 8px 8px 0;background:var(--tint);color:var(--ink);font-size:13.5px;font-weight:600;line-height:1.55}
-.awards .paper::before{content:"논문";display:inline-block;margin-right:8px;padding:1px 7px;border-radius:999px;background:var(--navy-solid);color:#fff;font-size:11px;font-weight:700;vertical-align:1px}
+.awards .paper::before{content:"논문명";display:inline-block;margin-right:8px;padding:1px 7px;border-radius:999px;background:var(--navy-solid);color:#fff;font-size:11px;font-weight:700;vertical-align:1px}
 
 /* v25: tab panels opened from a link land below the sticky tab bar */
 [role=tabpanel]{scroll-margin-top:60px}
