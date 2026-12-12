@@ -636,3 +636,6 @@ a.tier-body:hover .act.main{box-shadow:0 6px 18px rgba(30,50,130,.25)}
 @media (min-width:1180px){html{zoom:1.03}}
 @media (min-width:1500px){html{zoom:1.1}}
 @media (max-width:760px){body{font-size:15px}}
+
+/* v40: KSC·ASK rows - member names emphasized too */
+.awards tr.hl .who{font-weight:700;color:var(--ink)}
