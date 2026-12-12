@@ -571,3 +571,35 @@ a.tier-body:hover .act.main{box-shadow:0 6px 18px rgba(30,50,130,.25)}
 .orbit .o2{left:21%;top:79%}
 .orbit .o3{left:79%;top:79%}
 .orbit .o4{left:89.6%;top:39.4%}
+
+/* v35: cleaner orbit - flat rings, text pills */
+.o2v .r3{background:#f6f7fb;border:1px solid #e3e7f1}
+.o2v .r2{width:62%;height:62%;background:#eaeefb;border:1px solid #d3dbf5}
+.o2v .r1{width:30%;height:30%;box-shadow:none}
+.o2v .r1 b{font-size:clamp(15px,4.8cqw,23px)}
+.o2v .r1 span{font-size:clamp(10.5px,2.7cqw,13px)}
+.o2v .rtitle b{font-size:clamp(13px,3.7cqw,18px);color:var(--navy)}
+.o2v .rtitle span{font-size:clamp(10.5px,2.7cqw,13px)}
+.o2v .t3{top:9.5%}
+.o2v .t2{top:26.5%}
+.o2v .pl{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;padding:.45em .9em;border-radius:999px;font-size:clamp(11px,3cqw,14.5px);font-weight:700;text-decoration:none;line-height:1.2;transition:background .15s,color .15s}
+.o2v .m1,.o2v .m2{background:#fff;color:var(--navy);border:1.5px solid #9fb0e8}
+.o2v .m1:hover,.o2v .m2:hover{background:var(--navy-solid);color:#fff;border-color:var(--navy-solid)}
+.o2v .x1,.o2v .x2,.o2v .x3,.o2v .x4{background:#fff;color:#4a5570;border:1px solid #dde2ee}
+.o2v .x1:hover,.o2v .x2:hover,.o2v .x3:hover,.o2v .x4:hover{color:var(--navy);border-color:var(--navy)}
+.o2v .m1{left:30%;top:64%}
+.o2v .m2{left:70%;top:64%}
+.o2v .x1{left:14.5%;top:71%}
+.o2v .x2{left:31%;top:88%}
+.o2v .x3{left:69%;top:88%}
+.o2v .x4{left:85.5%;top:71%}
+
+/* v36: orbit items as plain text inside each ring */
+.o2v .r2{width:68%;height:68%}
+.o2v .r1{width:28%;height:28%}
+.o2v .t3{top:8.5%}
+.o2v .t2{top:24.5%}
+.o2v .itm{position:absolute;left:50%;transform:translate(-50%,-50%);margin:0;text-align:center;white-space:nowrap;font-weight:700;line-height:1.55}
+.o2v .im{top:73.5%;font-size:clamp(11.5px,3.2cqw,15px);color:var(--navy)}
+.o2v .im i{font-style:normal;font-weight:600;color:var(--muted);margin:0 .3em}
+.o2v .io{top:90%;font-size:clamp(11px,3cqw,14px);color:#4a5570}

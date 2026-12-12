@@ -49,7 +49,7 @@ def page(fname, title, body, desc="데이터분석·AI 연합동아리 DF(Data F
 <meta name="description" content="{desc}">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/style.css?v=34">
+<link rel="stylesheet" href="assets/style.css?v=36">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B2XD9648JP"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-B2XD9648JP');</script>
 </head>
@@ -205,18 +205,13 @@ club = cover("DF 동아리 활동 안내",
   <h2 class="sec-title">활동 한눈에 보기</h2>
   <p class="lead-s">DF의 활동은 <strong>정기 세션</strong>을 중심으로, 필수로 참여하는 <strong>세부 활동</strong>과 자유롭게 참여하는 <strong>기타 활동</strong>으로 이루어집니다.</p>
   <div class="orbit-wrap">
-    <div class="orbit" role="img" aria-label="가운데 정기 세션, 그 바깥에 세부 활동, 가장 바깥에 기타 활동이 있는 동심원 그림">
+    <div class="orbit o2v" role="img" aria-label="가운데 정기 세션, 그 바깥에 세부 활동, 가장 바깥에 기타 활동이 있는 동심원 그림">
       <div class="ring r3"></div><div class="ring r2"></div>
       <a class="ring r1" href="#session"><b>정기 세션</b><span>필수 · 매주 목요일</span></a>
-      <div class="rtitle t3"><b>기타 활동</b><span>선택 · 상시 진행</span></div>
-      <div class="rtitle t2"><b>세부 활동</b><span>필수 · 자율 일정</span></div>
-      <a class="bub b2 s1" href="#study">스터디<br>테마</a>
-      <a class="bub b2 s2" href="#study">친목<br>테마</a>
-      <span class="tag-one">둘 중 1개 이상</span>
-      <a class="bub b3 o1" href="#study">뒤풀이</a>
-      <a class="bub b3 o2" href="#study">MT</a>
-      <a class="bub b3 o3" href="#seminar-contest">선배<br>특강</a>
-      <a class="bub b3 o4" href="#seminar-contest">선택<br>공모전</a>
+      <div class="rtitle t3"><b>기타 활동</b><span>선택 · 상시</span></div>
+      <div class="rtitle t2"><b>세부 활동</b><span>필수 · 1개 이상</span></div>
+      <p class="itm im">스터디 테마 <i>또는</i> 친목 테마</p>
+      <p class="itm io">뒤풀이 · MT<br>선배 특강 · 선택 공모전</p>
     </div>
     <div class="orbit-legend">
       <a class="lg l1" href="#session">
