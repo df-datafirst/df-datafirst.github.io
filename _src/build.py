@@ -27,7 +27,7 @@ NAV = [
 
 SUBNAV = {
     "club.html": [("overview", "활동 개요"), ("session", "정기 세션"),
-                  ("study", "세부 활동"), ("seminar-contest", "특강·공모전"), ("rules", "회비·회칙")],
+                  ("study", "세부 활동"), ("etc", "기타 활동"), ("rules", "회비·회칙")],
     "apply.html": [("recruit", "모집 안내"), ("evaluation", "평가 절차")],
 }
 
@@ -224,7 +224,7 @@ club = cover("DF 동아리 활동 안내",
       <p class="cap"><b>필수</b> · 1개 이상 참여</p>
     </a>
     <span class="plus" aria-hidden="true">+</span>
-    <a class="cw" href="#seminar-contest">
+    <a class="cw" href="#etc">
       <div class="c c3">
         <b>기타 활동</b>
         <div class="grid4"><span>뒤풀이</span><span>MT</span><span>선배 특강</span><span>선택 공모전</span></div>
@@ -282,16 +282,11 @@ club = cover("DF 동아리 활동 안내",
     <p style="margin:0">보드게임·영화·맛집 등 다양한 친목 테마를 운영합니다. 관심 있는 테마를 골라 부원들과 함께 활동합니다.</p>
   </div>
 </div>
-  <h3 class="eval-h" style="margin-top:30px">그 외 친목 활동 <small class="opt">선택 참여</small></h3>
-  <dl class="sheet">
-    <dt>뒤풀이</dt><dd>OT 및 프로젝트가 끝날 때마다 진행합니다.</dd>
-    <dt>MT</dt><dd>1년에 두 번 진행합니다.</dd>
-  </dl>
-  <p class="small" style="margin-top:10px">뒤풀이와 MT는 세부 활동과 별개로 선택 참여입니다. (신입 부원 첫 뒤풀이 제외)</p>
 </div></section>
 
 <section class="band tint"><div class="wrap">
-  <h2 class="sec-title">선배 초청 특강 · 공모전 활동</h2>
+  <h2 class="sec-title">기타 활동</h2>
+  <p style="margin:0 0 18px">필수 활동 외에도 원하는 활동에 자유롭게 참여할 수 있습니다.</p>
   <div class="grid2">
     <div class="prose">
       <p><strong>선배 초청 특강</strong> — 취업한 현직자 선배와 대학원에 진학한 선배를 모셔 준비 과정과 노하우를 듣습니다. 정기 세션 시간에 월 1회 진행하며, 자유로운 Q&amp;A로 궁금한 점을 바로 물어볼 수 있습니다.</p>
@@ -309,6 +304,12 @@ club = cover("DF 동아리 활동 안내",
       <p style="margin:14px 0 0"><a href="seminar.html">특강 내용 보기 →</a></p>
     </div>
   </div>
+  <h3 class="eval-h" style="margin-top:34px">친목 활동 <small class="opt">선택 참여</small></h3>
+  <dl class="sheet">
+    <dt>뒤풀이</dt><dd>OT 및 프로젝트가 끝날 때마다 진행합니다.</dd>
+    <dt>MT</dt><dd>1년에 두 번 진행합니다.</dd>
+  </dl>
+  <p class="small" style="margin-top:10px">뒤풀이와 MT는 세부 활동의 친목 테마와 별개로 선택 참여입니다. (신입 부원 첫 뒤풀이 제외)</p>
 </div></section>
 
 
@@ -334,8 +335,8 @@ club = cover("DF 동아리 활동 안내",
 """
 _cb = split_bands(club)
 club = club[:club.index('<section class="band')] + tabs(list(zip(
-    ["overview","session","study","seminar-contest","rules"],
-    ["활동 개요","정기 세션","세부 활동","특강·공모전","회비·회칙"], _cb)))
+    ["overview","session","study","etc","rules"],
+    ["활동 개요","정기 세션","세부 활동","기타 활동","회비·회칙"], _cb)))
 page("club.html", "데이터분석 AI 연합동아리 DF - 동아리", club)
 
 # ---------------------------------------------------------------- program
