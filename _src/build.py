@@ -71,6 +71,7 @@ def page(fname, title, body, desc=None, extra_head=""):
     url = SITE if fname == "index.html" else SITE + fname
     t_plain = _h.unescape(title)
     head_seo = f"""<link rel="canonical" href="{url}">
+<meta name="naver-site-verification" content="4dc4b98656eb5f94d6c3436dadbe313c95538683">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DF (Data First)">
 <meta property="og:locale" content="ko_KR">
