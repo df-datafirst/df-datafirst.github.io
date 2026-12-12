@@ -631,3 +631,8 @@ a.tier-body:hover .act.main{box-shadow:0 6px 18px rgba(30,50,130,.25)}
 .trio .cap b{color:var(--navy)}
 .trio-note{text-align:center;margin:22px 0 0}
 @media (max-width:860px){.trio{flex-direction:column;gap:8px}.trio .c1{width:250px;height:250px}.trio .c2,.trio .c3{width:220px;height:220px}}
+
+/* v38: slightly smaller text overall */
+@media (min-width:1180px){html{zoom:1.03}}
+@media (min-width:1500px){html{zoom:1.1}}
+@media (max-width:760px){body{font-size:15px}}
