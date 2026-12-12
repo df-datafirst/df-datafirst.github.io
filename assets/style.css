@@ -639,3 +639,12 @@ a.tier-body:hover .act.main{box-shadow:0 6px 18px rgba(30,50,130,.25)}
 
 /* v40: KSC·ASK rows - member names emphasized too */
 .awards tr.hl .who{font-weight:700;color:var(--ink)}
+
+/* v41: awards table one step smaller */
+.awards{font-size:13px}
+.awards th,.awards td{padding:7px 6px}
+.awards th{font-size:12px}
+.awards td.k{font-size:12.5px}
+.awards .who{font-size:11.5px}
+.awards .paper{margin-top:5px;padding:4px 9px;font-size:12.5px}
+.awards .paper::before{font-size:10px}
