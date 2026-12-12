@@ -465,3 +465,12 @@ a.stat span{color:var(--navy)}
 
 /* v29: wrapped member names align with the event name */
 .awards .who{margin-left:0}
+
+/* v30: tighter awards table */
+.awards{font-size:14px}
+.awards th,.awards td{padding:8px 6px}
+.awards th{font-size:13px;width:4em}
+.awards td.k{font-size:13.5px;width:6em}
+.awards .who{font-size:12px}
+.awards .paper{margin-top:6px;padding:5px 10px;font-size:13px;line-height:1.5}
+.awards .paper::before{font-size:10.5px;padding:0 6px;margin-right:6px}
