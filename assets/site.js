@@ -150,7 +150,7 @@
 }
 
 // Q&A: opening one answer closes the others
-document.querySelectorAll('details').forEach(d => d.addEventListener('toggle', () => {
+document.querySelectorAll('.faq').forEach(faq => faq.querySelectorAll('details').forEach(d => d.addEventListener('toggle', () => {
   if (!d.open) return;
-  document.querySelectorAll('details[open]').forEach(o => { if (o !== d) o.open = false; });
-}));
+  faq.querySelectorAll('details[open]').forEach(o => { if (o !== d) o.open = false; });
+})));
