@@ -189,7 +189,7 @@ home = f"""
   <div class="grid3 why">
     <article class="card why-card"><span class="num">01</span><h3>즉시 프로젝트 진행</h3><ul><li>대단한 실력보다 팀 프로젝트를 함께할 수 있는 기초 역량을 갖춘 부원들로 구성됩니다.</li><li>기초 역량은 혼자 준비하거나 「입문자를 위한 머신러닝」 수료로 갖출 수 있습니다.</li><li>동아리 안에서 별도 교육 없이 매주 정기 세션을 팀 프로젝트로 진행합니다.</li><li>활동이 끝나면 공모전 수상, 논문, 포트폴리오 등 결과물이 남습니다.</li></ul></article>
     <article class="card why-card"><span class="num">02</span><h3>트렌드를 빠르게 반영</h3><ul><li>비교적 최근 생긴 동아리로, 공모전과 최신 연구 흐름을 활동에 바로 반영합니다.</li><li>잘 쓰지 않는 기술·툴은 건너뛰고, 새로운 기술·툴은 바로 공유하며 도입합니다.</li></ul></article>
-    <article class="card why-card"><span class="num">03</span><h3>모두가 동등한 팀원으로</h3><ul><li>프로젝트 중심으로 활동해 고정된 선후배 관계가 없습니다.</li><li>기존 부원의 도움으로 적응한 뒤, 모두 같은 팀원으로 아이디어를 냅니다.</li><li>활동 기간보다 다양한 시각과 아이디어를 중요하게 여깁니다.</li></ul></article>
+    <article class="card why-card"><span class="num">03</span><h3>다양한 아이디어가 모이는 팀</h3><ul><li>프로젝트 중심으로 활동해 고정된 선후배 관계가 없습니다.</li><li>기존 부원의 도움으로 적응한 뒤, 모두 같은 팀원으로 아이디어를 냅니다.</li><li>활동 기간보다 다양한 시각과 아이디어를 중요하게 여깁니다.</li></ul></article>
     <article class="card why-card"><span class="num">04</span><h3>쌓여 있는 공모전 정보와 노하우</h3><ul><li>150개 이상의 프로젝트와 35회 이상의 수상·게재 경험에서 쌓인 정보와 노하우를 공유합니다.</li><li>어떤 대회가 열리는지, 어떻게 준비할지 혼자 찾아다닐 필요가 없습니다.</li></ul></article>
     <article class="card why-card"><span class="num">05</span><h3>친목이 곧 네트워크</h3><ul><li>프로젝트별 뒤풀이와 연 2회 MT 등 친목 활동이 있습니다. (OT 날 첫 뒤풀이 외 자유 참여)</li><li>함께 프로젝트하고 어울리며 친해진 사이가 동아리 활동 이후에도 이어져, 대회·취업·진학 정보를 편하게 묻고 나누는 네트워크가 됩니다.</li></ul></article>
     <article class="card why-card"><span class="num">06</span><h3>취업·대학원 진학까지 연결</h3><ul><li>학생 동아리에서는 흔치 않은 논문 공동 작성과 학회 투고, 게재 승인에 도전합니다.</li><li>현직자와 대학원에 진학한 선배를 초청해 매달 특강을 엽니다.</li><li>동아리에서 친해진 선배와 동기들이 먼저 취업하거나 진학한 뒤, 준비 과정과 경험을 나누며 직접 도와주는 경우가 많습니다.</li></ul></article>
