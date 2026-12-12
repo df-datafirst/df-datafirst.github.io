@@ -144,7 +144,7 @@ AWARDS_GRID = """  <div class="grid2">
       </table>
     </div>
   </div>
-  <p class="small" style="margin:14px 0 0">2026년 11월 기준 · 동아리 공식 활동(정기 세션 팀 활동)만 포함</p>"""
+  <p class="small" style="margin:14px 0 0">2026년 11월 기준 · 정기 세션을 비롯한 DF 공식 활동을 통한 실적만 포함</p>"""
 
 def awards_band(cls, title, sub):
     return f'''<section class="band {cls}"><div class="wrap">
@@ -644,7 +644,7 @@ page("index.html", "데이터분석 AI 연합동아리 DF", home)
 
 # ---------------------------------------------------------------- awards
 awards_page = cover("수상 · 논문 실적",
-    "DF 부원들이 정기 세션의 실전 프로젝트와 공모전 활동으로 거둔 수상과 논문 게재 실적입니다. 2024년부터 35회 이상의 수상·논문 게재를 이어 오고 있습니다.") + f"""
+    "DF 부원들이 정기 세션을 비롯한 DF 공식 활동을 통해 거둔 수상과 논문 게재 실적입니다. 2024년부터 35회 이상의 수상·논문 게재를 이어 오고 있습니다.") + f"""
 <section class="band"><div class="wrap">
 {AWARDS_GRID}
   <div class="btns" style="margin-top:26px"><a class="btn" href="projects.html">주요 프로젝트 보기 →</a><a class="btn ghost" href="club.html">동아리 활동 알아보기 →</a></div>
