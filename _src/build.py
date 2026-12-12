@@ -111,7 +111,7 @@ AWARDS_GRID = """  <div class="grid2">
     <div class="card">
       <h3>2026</h3>
       <table class="awards">
-        <tr><th>가을</th><td class="k">논문 게재</td><td>KSC 학술대회 <span class="who">이민서, 강주영, 나이현, 류현주, 오윤지</span></td></tr>
+        <tr><th>가을</th><td class="k">논문 게재</td><td>KSC 학술대회 <span class="who">이민서, 강주영, 나이현, 류현주, 오윤지</span><span class="paper">POPE의 popular 분할은 빈도 편향을 측정하는가: 객체 공기와 빈도의 분리</span></td></tr>
         <tr><th></th><td class="k">논문 게재</td><td>KSC 학술대회 <span class="who">한유승, 이윤슬, 김한솜</span><span class="paper">제한된 미세조정 예산에서 시계열 파운데이션 모델의 Zero-Shot-Few-Shot 성능 전환 구간 분석</span></td></tr>
         <tr><th></th><td class="k">논문 게재</td><td>KSC 학술대회 <span class="who">박준형 외</span><span class="paper">정책 탐색 강화학습 기반 적응형 디스패칭 규칙 접근법: 설비 고장이 있는 흐름공정 스케줄링</span></td></tr>
         <tr class="gap"><th>여름</th><td class="k">우수상</td><td>도서관 데이터 활용 공모전 <span class="who">강주영 외</span></td></tr>
