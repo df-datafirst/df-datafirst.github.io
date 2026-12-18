@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>데이터분석 AI 연합동아리 DF - 페이지 이동</title>
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<script>
+(function () {
+  var p = decodeURIComponent(location.pathname).toLowerCase();
+  var rules = [
+    [/apply|지원|모집|recruit/, "/apply.html"],
+    [/단기|learning|머신러닝|program/, "/program.html"],
+    [/수상|논문|award/, "/awards.html"],
+    [/프로젝트|project/, "/projects.html"],
+    [/특강|seminar/, "/seminar.html"],
+    [/일정|schedule|calendar/, "/schedule.html"],
+    [/faq|qna|q&a|질문|문의/, "/qna.html"],
+    [/동아리-소개|활동|club|회칙|회비|세션/, "/club.html"]
+  ];
+  var to = "/";
+  for (var i = 0; i < rules.length; i++) { if (rules[i][0].test(p)) { to = rules[i][1]; break; } }
+  window.__dfTo = to;
+  location.replace(to + location.hash);
+})();
+</script>
+</head>
+<body>
+<main id="main"><section class="band"><div class="wrap prose" style="padding:80px 0;text-align:center">
+<h1 class="sec-title">페이지 주소가 바뀌었습니다</h1>
+<p>새 홈페이지로 이동하고 있습니다. 자동으로 이동하지 않으면 <a href="/">홈으로 가기</a>를 눌러 주세요.</p>
+</div></section></main>
+</body></html>
