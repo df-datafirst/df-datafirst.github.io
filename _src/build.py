@@ -565,7 +565,7 @@ apply = cover("모집 안내",
     <div class="head">
       <h2>DF 동아리 신입 부원</h2>
       <p>정기 세션 활동 · 모집 인원 OO명</p>
-      <div class="dd">서류 마감 12월 24일(목) 오전 4:00 <span class="ext">연장</span></div>
+      <div class="dd">서류 마감 12월 24일(목) 23:59 <span class="ext">연장</span></div>
     </div>
     <div class="body">
       <div>
@@ -584,7 +584,7 @@ apply = cover("모집 안내",
       <div>
         <h3>모집 일정</h3>
         <ol class="steps">
-          <li class="hot"><b>서류 마감 <span class="ext">연장</span></b><span><s>12월 23일(수) 23:59</s> → 12월 24일(목) 오전 4:00</span></li>
+          <li class="hot"><b>서류 마감 <span class="ext">연장</span></b><span><s>12월 23일(수) 23:59</s> → 12월 24일(목) 23:59</span></li>
           <li><b>면접</b><span>12월 27일(일) ~ 28일(월) · Zoom 비대면</span></li>
           <li><b>최종 발표</b><span>12월 30일(수)</span></li>
           <li><b>첫 활동(OT)</b><span>12월 31일(목) 17:00 · 강남역 스터디룸 · 필참</span></li>
