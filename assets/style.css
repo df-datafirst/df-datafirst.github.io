@@ -654,3 +654,7 @@ a.tier-body:hover .act.main{box-shadow:0 6px 18px rgba(30,50,130,.25)}
   .hero-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px}
   .hero-btns .btn{width:auto;min-height:48px;padding:8px 6px;font-size:13px;line-height:1.3;justify-content:center;text-align:center;white-space:normal;word-break:keep-all}
 }
+
+/* v43: extended-deadline badge */
+.ext{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;background:#b08a3e;color:#fff!important;font-size:12px;font-weight:800;vertical-align:2px}
+.hot s{color:var(--muted)}
