@@ -95,7 +95,7 @@ def page(fname, title, body, desc=None, extra_head=""):
 {head_seo}
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/style.css?v=45">
+<link rel="stylesheet" href="assets/style.css?v=46">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B2XD9648JP"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-B2XD9648JP');</script>
 </head>
@@ -124,7 +124,7 @@ def page(fname, title, body, desc=None, extra_head=""):
     <p class="copy">© 2023–2027 DF. All rights reserved.</p>
   </div>
 </footer>
-<script src="assets/site.js?v=17"></script>
+<script src="assets/site.js?v=18"></script>
 </body>
 </html>
 """
@@ -548,8 +548,35 @@ seminar = cover("선배 초청 특강",
 page("seminar.html", "데이터분석 AI 연합동아리 DF - 선배 특강", seminar)
 
 # ---------------------------------------------------------------- apply
-def links_block(doc, form, closed=False):
-    first = '<span class="btn off" aria-disabled="true">서류 접수 마감</span>' if closed else f'<a class="btn" href="{form}">지원서 작성</a>'
+import datetime as _dt0
+def _after(x):
+    d = _dt0.datetime.fromisoformat(x) + _dt0.timedelta(seconds=1)
+    return d.strftime("%Y-%m-%dT%H:%M:%S")
+_KST = _dt0.timezone(_dt0.timedelta(hours=9))
+_NOW = _dt0.datetime.now(_KST)
+def _t(x):
+    return _dt0.datetime.fromisoformat(x + "+09:00") if x else None
+
+def when(html, frm=None, to=None, tag="span", cls=""):
+    """Shown only between frm and to (KST, inclusive)."""
+    on = (not frm or _NOW >= _t(frm)) and (not to or _NOW <= _t(to))
+    a = (f' data-show-from="{frm}+09:00"' if frm else "") + (f' data-show-to="{to}+09:00"' if to else "")
+    c = f' class="{cls}"' if cls else ""
+    return f'<{tag}{c}{a}{"" if on else " hidden"}>{html}</{tag}>'
+
+def steps(items):
+    """items: (title, detail, frm, to, live_label, done_label)."""
+    out = []
+    for title, detail, frm, to, live, done in items:
+        st = "done" if to and _NOW > _t(to) else ("hot" if (not frm or _NOW >= _t(frm)) else "")
+        badge = f'<span class="live">{live}</span>' if st == "hot" and live else (f'<span class="tag-done">{done}</span>' if st == "done" else "")
+        a = (f' data-from="{frm}+09:00"' if frm else "") + f' data-to="{to}+09:00" data-live="{live}" data-done="{done}"'
+        out.append(f'<li class="{st}"{a}><b>{title} {badge}</b><span>{detail}</span></li>')
+    return '<ol class="steps tl">' + "\n".join(out) + "</ol>"
+
+def links_block(doc, form, close_at=None):
+    first = (when(f'<a class="btn" href="{form}">지원서 작성</a>', to=close_at) +
+             when('<span class="btn off" aria-disabled="true">서류 접수 마감</span>', frm=_after(close_at))) if close_at else f'<a class="btn" href="{form}">지원서 작성</a>'
     return f"""<div class="btns">
   {first}
   <a class="btn ghost" href="{doc}">모집 공고 전문</a>
@@ -560,13 +587,13 @@ apply = cover("모집 안내",
     "DF는 매 시즌 동아리 신입 부원과 단기 프로그램 「입문자를 위한 머신러닝」 참가자를 모집합니다. 지원 전에 이번 시즌 모집 안내와 함께 <a href=\"#evaluation\">평가 절차</a>도 꼭 확인하시기 바랍니다.") + f"""
 <section class="band"><div class="wrap">
   <h2 class="sec-title">2027 겨울 시즌 모집 안내</h2>
-  <p class="eval-sub">동아리 신입 부원 서류 접수는 마감되었고 현재 면접이 진행 중입니다. 단기 프로그램 「입문자를 위한 머신러닝」은 <strong>1월 2일(토) 23:59</strong>까지 지원할 수 있습니다.</p>
+  {when('두 과정은 동시에 활동할 수 없으니, 둘 다 관심이 있다면 아래 <a href="#dup">중복 지원 안내</a>를 먼저 확인하시기 바랍니다.', to="2026-12-24T23:59:59", tag="p", cls="eval-sub")}{when('동아리 신입 부원 서류 접수는 마감되었습니다. 단기 프로그램 「입문자를 위한 머신러닝」은 <strong>1월 2일(토) 23:59</strong>까지 지원할 수 있습니다.', frm="2026-12-25T00:00:00", to="2027-01-02T23:59:59", tag="p", cls="eval-sub")}{when('2027 겨울 시즌 모집이 모두 마감되었습니다. 다음 시즌 모집 소식은 인스타그램 <a href="https://www.instagram.com/df_datafirst/">@df_datafirst</a>에서 안내합니다.', frm="2027-01-03T00:00:00", tag="p", cls="eval-sub")}
   <div class="tracks">
   <article class="track" id="club">
     <div class="head">
       <h2>DF 동아리 신입 부원</h2>
       <p>정기 세션 활동 · 모집 인원 OO명</p>
-      <div class="dd">서류 접수 마감 <span class="live">면접 진행 중</span></div>
+      <div class="dd">{when('서류 마감 12월 24일(목) 23:59 <span class="live">접수 중</span>', to="2026-12-24T23:59:59")}{when('서류 접수 마감 <span class="live">면접 예정</span>', frm="2026-12-25T00:00:00", to="2026-12-26T23:59:59")}{when('서류 접수 마감 <span class="live">면접 진행 중</span>', frm="2026-12-27T00:00:00", to="2026-12-28T23:59:59")}{when('면접 완료 <span class="live">최종 발표 예정</span>', frm="2026-12-29T00:00:00", to="2026-12-30T23:59:59")}{when('최종 발표 완료 <span class="tag-done">모집 종료</span>', frm="2026-12-31T00:00:00")}</div>
     </div>
     <div class="body">
       <div>
@@ -584,14 +611,14 @@ apply = cover("모집 안내",
       </dl>
       <div>
         <h3>모집 일정</h3>
-        <ol class="steps">
-          <li class="done"><b>서류 마감 <span class="tag-done">완료</span></b><span>12월 24일(목) 23:59</span></li>
-          <li class="hot"><b>면접 <span class="live">진행 중</span></b><span>12월 27일(일) ~ 28일(월) · Zoom 비대면</span></li>
-          <li><b>최종 발표</b><span>12월 30일(수)</span></li>
-          <li><b>첫 활동(OT)</b><span>12월 31일(목) 17:00 · 강남역 스터디룸 · 필참</span></li>
-        </ol>
+        {steps([
+          ("서류 마감", "12월 24일(목) 23:59", None, "2026-12-24T23:59:59", "접수 중", "완료"),
+          ("면접", "12월 27일(일) ~ 28일(월) · Zoom 비대면", "2026-12-27T00:00:00", "2026-12-28T23:59:59", "진행 중", "완료"),
+          ("최종 발표", "12월 30일(수)", "2026-12-29T00:00:00", "2026-12-30T23:59:59", "발표 예정", "발표 완료"),
+          ("첫 활동(OT)", "12월 31일(목) 17:00 · 강남역 스터디룸 · 필참", "2026-12-31T00:00:00", "2026-12-31T23:59:59", "오늘", "완료"),
+        ])}
       </div>
-      {links_block(CLUB_DOC, CLUB_FORM, closed=True)}
+      {links_block(CLUB_DOC, CLUB_FORM, close_at="2026-12-24T23:59:59")}
       <details class="poster"><summary>모집 포스터 보기</summary><img src="img/poster-club.jpg" width="891" height="1260" alt="DF 2027 겨울 시즌 신입 부원 모집 포스터" loading="lazy"></details>
     </div>
   </article>
@@ -600,7 +627,7 @@ apply = cover("모집 안내",
     <div class="head">
       <h2>단기 프로그램 「입문자를 위한 머신러닝」</h2>
       <p>머신러닝 입문 과정 · 30명 내외</p>
-      <div class="dd">서류 마감 1월 2일(토) 23:59</div>
+      <div class="dd">{when('서류 마감 1월 2일(토) 23:59 <span class="live">접수 중</span>', to="2027-01-02T23:59:59")}{when('서류 접수 마감 <span class="live">최종 발표 예정</span>', frm="2027-01-03T00:00:00", to="2027-01-04T23:59:59")}{when('최종 발표 완료 <span class="tag-done">모집 종료</span>', frm="2027-01-05T00:00:00")}</div>
     </div>
     <div class="body">
       <div>
@@ -621,13 +648,13 @@ apply = cover("모집 안내",
       </dl>
       <div>
         <h3>모집 일정</h3>
-        <ol class="steps">
-          <li class="hot"><b>서류 마감</b><span>1월 2일(토) 23:59</span></li>
-          <li><b>최종 합격 발표</b><span>1월 4일(월) 예정</span></li>
-          <li><b>첫 활동(OT)</b><span>1월 5일(화) 17시 · 필참</span></li>
-        </ol>
+        {steps([
+          ("서류 마감", "1월 2일(토) 23:59", None, "2027-01-02T23:59:59", "접수 중", "완료"),
+          ("최종 합격 발표", "1월 4일(월)", "2027-01-03T00:00:00", "2027-01-04T23:59:59", "발표 예정", "발표 완료"),
+          ("첫 활동(OT)", "1월 5일(화) 17시 · 필참", "2027-01-05T00:00:00", "2027-01-05T23:59:59", "오늘", "완료"),
+        ])}
       </div>
-      {links_block(ML_DOC, ML_FORM)}
+      {links_block(ML_DOC, ML_FORM, close_at="2027-01-02T23:59:59")}
       <details class="poster"><summary>모집 포스터 보기</summary><img src="img/poster-ml.jpg" width="891" height="1260" alt="DF 2027 겨울 시즌 입문자를 위한 머신러닝 모집 포스터" loading="lazy"></details>
     </div>
   </article>

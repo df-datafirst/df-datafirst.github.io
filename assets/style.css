@@ -665,3 +665,6 @@ a.tier-body:hover .act.main{box-shadow:0 6px 18px rgba(30,50,130,.25)}
 .tag-done{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;background:#e6e9f0;color:#55607a;font-size:12px;font-weight:800;vertical-align:2px}
 .steps li.done::before{background:var(--navy-solid);border-color:var(--navy-solid)}
 .steps li.done b,.steps li.done span{color:var(--muted)}
+
+/* v46: hidden always hides (date-based status blocks) */
+[hidden]{display:none!important}

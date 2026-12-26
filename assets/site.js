@@ -154,3 +154,21 @@ document.querySelectorAll('.faq').forEach(faq => faq.querySelectorAll('details')
   if (!d.open) return;
   faq.querySelectorAll('details[open]').forEach(o => { if (o !== d) o.open = false; });
 })));
+
+// recruitment schedule: switch statuses by date (KST) in the visitor's browser
+(function () {
+  var now = Date.now(), t = function (x) { return x ? Date.parse(x) : null; };
+  document.querySelectorAll('[data-show-from],[data-show-to]').forEach(function (el) {
+    var f = t(el.dataset.showFrom), to = t(el.dataset.showTo);
+    el.hidden = !((f === null || now >= f) && (to === null || now <= to));
+  });
+  document.querySelectorAll('.steps.tl li[data-to]').forEach(function (li) {
+    var f = t(li.dataset.from), to = t(li.dataset.to);
+    var st = now > to ? 'done' : ((f === null || now >= f) ? 'hot' : '');
+    li.className = st;
+    var b = li.querySelector('b'); if (!b) return;
+    b.querySelectorAll('.live,.tag-done').forEach(function (x) { x.remove(); });
+    var label = st === 'hot' ? li.dataset.live : st === 'done' ? li.dataset.done : '';
+    if (label) { var s = document.createElement('span'); s.className = st === 'hot' ? 'live' : 'tag-done'; s.textContent = label; b.appendChild(document.createTextNode(' ')); b.appendChild(s); }
+  });
+})();
