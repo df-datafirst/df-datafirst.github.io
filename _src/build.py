@@ -95,7 +95,7 @@ def page(fname, title, body, desc=None, extra_head=""):
 {head_seo}
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/style.css?v=44">
+<link rel="stylesheet" href="assets/style.css?v=45">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B2XD9648JP"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-B2XD9648JP');</script>
 </head>
@@ -548,9 +548,10 @@ seminar = cover("선배 초청 특강",
 page("seminar.html", "데이터분석 AI 연합동아리 DF - 선배 특강", seminar)
 
 # ---------------------------------------------------------------- apply
-def links_block(doc, form):
+def links_block(doc, form, closed=False):
+    first = '<span class="btn off" aria-disabled="true">서류 접수 마감</span>' if closed else f'<a class="btn" href="{form}">지원서 작성</a>'
     return f"""<div class="btns">
-  <a class="btn" href="{form}">지원서 작성</a>
+  {first}
   <a class="btn ghost" href="{doc}">모집 공고 전문</a>
 </div>
 <p class="small" style="margin:0">문의: <a href="{KAKAO}">카카오톡 오픈채팅</a> · 인스타그램 <a href="{INSTA}">@df_datafirst</a></p>"""
@@ -559,13 +560,13 @@ apply = cover("모집 안내",
     "DF는 매 시즌 동아리 신입 부원과 단기 프로그램 「입문자를 위한 머신러닝」 참가자를 모집합니다. 지원 전에 이번 시즌 모집 안내와 함께 <a href=\"#evaluation\">평가 절차</a>도 꼭 확인하시기 바랍니다.") + f"""
 <section class="band"><div class="wrap">
   <h2 class="sec-title">2027 겨울 시즌 모집 안내</h2>
-  <p class="eval-sub">두 과정은 동시에 활동할 수 없으니, 둘 다 관심이 있다면 아래 <a href="#dup">중복 지원 안내</a>를 먼저 확인하시기 바랍니다.</p>
+  <p class="eval-sub">동아리 신입 부원 서류 접수는 마감되었고 현재 면접이 진행 중입니다. 단기 프로그램 「입문자를 위한 머신러닝」은 <strong>1월 2일(토) 23:59</strong>까지 지원할 수 있습니다.</p>
   <div class="tracks">
   <article class="track" id="club">
     <div class="head">
       <h2>DF 동아리 신입 부원</h2>
       <p>정기 세션 활동 · 모집 인원 OO명</p>
-      <div class="dd">서류 마감 12월 24일(목) 23:59 <span class="ext">연장</span></div>
+      <div class="dd">서류 접수 마감 <span class="live">면접 진행 중</span></div>
     </div>
     <div class="body">
       <div>
@@ -584,13 +585,13 @@ apply = cover("모집 안내",
       <div>
         <h3>모집 일정</h3>
         <ol class="steps">
-          <li class="hot"><b>서류 마감 <span class="ext">연장</span></b><span><s>12월 23일(수) 23:59</s> → 12월 24일(목) 23:59</span></li>
-          <li><b>면접</b><span>12월 27일(일) ~ 28일(월) · Zoom 비대면</span></li>
+          <li class="done"><b>서류 마감 <span class="tag-done">완료</span></b><span>12월 24일(목) 23:59</span></li>
+          <li class="hot"><b>면접 <span class="live">진행 중</span></b><span>12월 27일(일) ~ 28일(월) · Zoom 비대면</span></li>
           <li><b>최종 발표</b><span>12월 30일(수)</span></li>
           <li><b>첫 활동(OT)</b><span>12월 31일(목) 17:00 · 강남역 스터디룸 · 필참</span></li>
         </ol>
       </div>
-      {links_block(CLUB_DOC, CLUB_FORM)}
+      {links_block(CLUB_DOC, CLUB_FORM, closed=True)}
       <details class="poster"><summary>모집 포스터 보기</summary><img src="img/poster-club.jpg" width="891" height="1260" alt="DF 2027 겨울 시즌 신입 부원 모집 포스터" loading="lazy"></details>
     </div>
   </article>
