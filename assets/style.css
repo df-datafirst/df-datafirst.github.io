@@ -668,3 +668,10 @@ a.tier-body:hover .act.main{box-shadow:0 6px 18px rgba(30,50,130,.25)}
 
 /* v46: hidden always hides (date-based status blocks) */
 [hidden]{display:none!important}
+
+.notice-band{padding:18px 0 0!important}
+.notice{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 18px;border:1px solid #b08a3e;border-radius:14px;background:#fbf7ee;color:inherit;text-decoration:none}
+.notice .ext{margin-left:0}
+.notice .nt{flex:1;min-width:220px;font-size:15px}
+.notice .go{font-weight:800;color:#b08a3e;white-space:nowrap}
+.notice:hover{background:#f6efdf}
