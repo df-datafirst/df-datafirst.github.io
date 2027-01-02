@@ -675,3 +675,5 @@ a.tier-body:hover .act.main{box-shadow:0 6px 18px rgba(30,50,130,.25)}
 .notice .nt{flex:1;min-width:220px;font-size:15px}
 .notice .go{font-weight:800;color:#b08a3e;white-space:nowrap}
 .notice:hover{background:#f6efdf}
+.notice-band:not([hidden]) + .band{padding-top:34px!important}
+@media (max-width:640px){.notice{gap:8px;padding:12px 14px}.notice .nt{min-width:0;flex-basis:100%;font-size:14px}}
