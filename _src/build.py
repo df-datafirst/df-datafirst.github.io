@@ -587,7 +587,7 @@ apply = cover("모집 안내",
     "DF는 매 시즌 동아리 신입 부원과 단기 프로그램 「입문자를 위한 머신러닝」 참가자를 모집합니다. 지원 전에 이번 시즌 모집 안내와 함께 <a href=\"#evaluation\">평가 절차</a>도 꼭 확인하시기 바랍니다.") + f"""
 <section class="band"><div class="wrap">
   <h2 class="sec-title">2027 겨울 시즌 모집 안내</h2>
-  {when('두 과정은 동시에 활동할 수 없으니, 둘 다 관심이 있다면 아래 <a href="#dup">중복 지원 안내</a>를 먼저 확인하시기 바랍니다.', to="2026-12-24T23:59:59", tag="p", cls="eval-sub")}{when('동아리 신입 부원 서류 접수는 마감되었습니다. 단기 프로그램 「입문자를 위한 머신러닝」은 <strong>1월 2일(토) 23:59</strong>까지 지원할 수 있습니다.', frm="2026-12-25T00:00:00", to="2027-01-02T23:59:59", tag="p", cls="eval-sub")}{when('2027 겨울 시즌 모집이 모두 마감되었습니다. 다음 시즌 모집 소식은 인스타그램 <a href="https://www.instagram.com/df_datafirst/">@df_datafirst</a>에서 안내합니다.', frm="2027-01-03T00:00:00", tag="p", cls="eval-sub")}
+  {when('두 과정은 동시에 활동할 수 없으니, 둘 다 관심이 있다면 아래 <a href="#dup">중복 지원 안내</a>를 먼저 확인하시기 바랍니다.', to="2026-12-24T23:59:59", tag="p", cls="eval-sub")}{when('동아리 신입 부원 서류 접수는 마감되었습니다. 단기 프로그램 「입문자를 위한 머신러닝」은 <strong>1월 3일(일) 23:59</strong>까지 지원할 수 있습니다(하루 연장).', frm="2026-12-25T00:00:00", to="2027-01-03T23:59:59", tag="p", cls="eval-sub")}{when('2027 겨울 시즌 모집이 모두 마감되었습니다. 다음 시즌 모집 소식은 인스타그램 <a href="https://www.instagram.com/df_datafirst/">@df_datafirst</a>에서 안내합니다.', frm="2027-01-04T00:00:00", tag="p", cls="eval-sub")}
   <div class="tracks">
   <article class="track" id="club">
     <div class="head">
@@ -627,7 +627,7 @@ apply = cover("모집 안내",
     <div class="head">
       <h2>단기 프로그램 「입문자를 위한 머신러닝」</h2>
       <p>머신러닝 입문 과정 · 30명 내외</p>
-      <div class="dd">{when('서류 마감 1월 2일(토) 23:59 <span class="live">접수 중</span>', to="2027-01-02T23:59:59")}{when('서류 접수 마감 <span class="live">최종 발표 예정</span>', frm="2027-01-03T00:00:00", to="2027-01-04T23:59:59")}{when('최종 발표 완료 <span class="tag-done">모집 종료</span>', frm="2027-01-05T00:00:00")}</div>
+      <div class="dd">{when('서류 마감 1월 3일(일) 23:59 <span class="ext">하루 연장</span> <span class="live">접수 중</span>', to="2027-01-03T23:59:59")}{when('서류 접수 마감 <span class="live">최종 발표 예정</span>', frm="2027-01-04T00:00:00", to="2027-01-04T23:59:59")}{when('최종 발표 완료 <span class="tag-done">모집 종료</span>', frm="2027-01-05T00:00:00")}</div>
     </div>
     <div class="body">
       <div>
@@ -649,12 +649,12 @@ apply = cover("모집 안내",
       <div>
         <h3>모집 일정</h3>
         {steps([
-          ("서류 마감", "1월 2일(토) 23:59", None, "2027-01-02T23:59:59", "접수 중", "완료"),
-          ("최종 합격 발표", "1월 4일(월)", "2027-01-03T00:00:00", "2027-01-04T23:59:59", "발표 예정", "발표 완료"),
+          ("서류 마감", "1월 3일(일) 23:59 · 하루 연장", None, "2027-01-03T23:59:59", "접수 중", "완료"),
+          ("최종 합격 발표", "1월 4일(월)", "2027-01-04T00:00:00", "2027-01-04T23:59:59", "발표 예정", "발표 완료"),
           ("첫 활동(OT)", "1월 5일(화) 17시 · 필참", "2027-01-05T00:00:00", "2027-01-05T23:59:59", "오늘", "완료"),
         ])}
       </div>
-      {links_block(ML_DOC, ML_FORM, close_at="2027-01-02T23:59:59")}
+      {links_block(ML_DOC, ML_FORM, close_at="2027-01-03T23:59:59")}
       <details class="poster"><summary>모집 포스터 보기</summary><img src="img/poster-ml.jpg" width="891" height="1260" alt="DF 2027 겨울 시즌 입문자를 위한 머신러닝 모집 포스터" loading="lazy"></details>
     </div>
   </article>
